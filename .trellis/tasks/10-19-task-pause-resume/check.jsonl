@@ -1,0 +1,4 @@
+{"_example": "Fill with {\"file\": \"<path>\", \"reason\": \"<why>\"}. Put spec/research files only — no code paths. Run `python .trellis/scripts/get_context.py --mode packages` to list available specs. Delete this line once real entries are added."}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Verify cancellation, watchdog thresholds, completion races and alert boundaries"}
+{"file": ".trellis/spec/backend/task-control.md", "reason": "Review complete pause lifecycle, scoped waits, input coverage, atomic watchdog claim and Tk thread ownership"}
+{"file": ".trellis/spec/backend/portal-return-interval.md", "reason": "Verify periodic return rounds, failed-round exclusion, interval validation and settings restoration"}

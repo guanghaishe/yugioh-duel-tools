@@ -1,0 +1,3 @@
+{"file": ".trellis/spec/backend/interrupted-dialogue.md", "reason": "Verify menu-boundary Retry recovery and limits"}
+{"file": ".trellis/spec/backend/task-control.md", "reason": "Cancellation must prevent further menu/candidate/key actions"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Require observed controls and retain threshold safety"}

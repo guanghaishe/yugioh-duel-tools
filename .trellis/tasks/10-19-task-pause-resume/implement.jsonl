@@ -1,0 +1,4 @@
+{"_example": "Fill with {\"file\": \"<path>\", \"reason\": \"<why>\"}. Put spec/research files only — no code paths. Run `python .trellis/scripts/get_context.py --mode packages` to list available specs. Delete this line once real entries are added."}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Preserve stop and watchdog race contracts while excluding paused time"}
+{"file": ".trellis/spec/backend/task-control.md", "reason": "Final executable pause and cancellation contracts"}
+{"file": ".trellis/spec/backend/portal-return-interval.md", "reason": "Periodic successful portal round counting, conditional settings validation and persistence"}

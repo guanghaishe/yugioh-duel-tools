@@ -1,0 +1,31 @@
+{
+  "id": "duel-links-r-card-exchange-skill",
+  "name": "duel-links-r-card-exchange-skill",
+  "title": "实现 Duel Links 固定坐标卡片选择提交功能",
+  "description": "从目标卡详情页进入副本选择页，下滚 5 次，按固定窗口像素点击 30 个位置，再点击转换后停止；默认 GUI 不依赖视觉模板。",
+  "status": "in_progress",
+  "dev_type": null,
+  "scope": "yugioh_auto_duel GUI、固定坐标输入、常量及测试；保留可选视觉接口，不修改现有技能与 CardTraderExchange",
+  "package": "yugioh_auto_duel",
+  "priority": "P2",
+  "creator": "yangxing",
+  "assignee": "yangxing",
+  "createdAt": "2026-10-10",
+  "completedAt": null,
+  "branch": null,
+  "base_branch": "main",
+  "worktree_path": null,
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [],
+  "parent": null,
+  "relatedFiles": [
+    "yugioh_auto_duel/gui/YugiohGUI.py",
+    "yugioh_auto_duel/config/Config.py",
+    "yugioh_auto_duel/duel_module/CardJewelConverter.py",
+    "yugioh_auto_duel/constant/CardJewelConvertConstants.py"
+  ],
+  "notes": "2026-10-13: User narrowed the default GUI workflow to one coordinate-only batch: enter copy selection, scroll 5 times, click 30 fixed positions, click Convert and stop. Templates are not required by run_selection(). Legacy visual run() remains optional. 55 focused mocked tests, compile checks and task context validation pass; no live conversion was executed.",
+  "meta": {}
+}

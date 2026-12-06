@@ -1,0 +1,3 @@
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Feishu delivery and HOME/WORLD worker stop contract"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Regression coverage and visual state safety"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "GUI worker layer conventions"}

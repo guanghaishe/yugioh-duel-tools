@@ -1,0 +1,75 @@
+{
+  "ticks": 187,
+  "runs": 2,
+  "button_text": "暂停",
+  "button_state": "disabled",
+  "worker_alive": false,
+  "observed_at": 4694.4907342,
+  "log": "--- 决斗者王国 功能启动 (共运行 1 次) ---\n当前功能已暂停\n当前功能已继续\n当前功能已暂停\n--- 决斗者王国 已立即停止 ---\n已请求立即停止当前功能\n当前功能已结束，可以开始其他功能\n--- 决斗者王国 功能启动 (共运行 1 次) ---\n--- 决斗者王国 已立即停止 ---\n已请求立即停止当前功能\n当前功能已结束，可以开始其他功能\n\n",
+  "history": [
+    {
+      "ticks": 0,
+      "runs": 0,
+      "button_text": "暂停",
+      "button_state": "disabled",
+      "worker_alive": false,
+      "observed_at": 4569.7550202
+    },
+    {
+      "ticks": 1,
+      "runs": 1,
+      "button_text": "暂停",
+      "button_state": "normal",
+      "worker_alive": true,
+      "observed_at": 4612.8480881
+    },
+    {
+      "ticks": 39,
+      "runs": 1,
+      "button_text": "继续",
+      "button_state": "normal",
+      "worker_alive": true,
+      "observed_at": 4620.6314507
+    },
+    {
+      "ticks": 39,
+      "runs": 1,
+      "button_text": "暂停",
+      "button_state": "normal",
+      "worker_alive": true,
+      "observed_at": 4647.9463865
+    },
+    {
+      "ticks": 113,
+      "runs": 1,
+      "button_text": "继续",
+      "button_state": "normal",
+      "worker_alive": true,
+      "observed_at": 4663.0134505
+    },
+    {
+      "ticks": 113,
+      "runs": 1,
+      "button_text": "暂停",
+      "button_state": "disabled",
+      "worker_alive": false,
+      "observed_at": 4669.490428
+    },
+    {
+      "ticks": 114,
+      "runs": 2,
+      "button_text": "暂停",
+      "button_state": "normal",
+      "worker_alive": true,
+      "observed_at": 4678.560297
+    },
+    {
+      "ticks": 187,
+      "runs": 2,
+      "button_text": "暂停",
+      "button_state": "disabled",
+      "worker_alive": false,
+      "observed_at": 4693.5323564
+    }
+  ]
+}

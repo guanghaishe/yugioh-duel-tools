@@ -1,0 +1,35 @@
+{
+  "ticks": 39,
+  "runs": 1,
+  "button_text": "继续",
+  "button_state": "normal",
+  "worker_alive": true,
+  "observed_at": 4621.481979,
+  "log": "--- 决斗者王国 功能启动 (共运行 1 次) ---\n当前功能已暂停\n\n",
+  "history": [
+    {
+      "ticks": 0,
+      "runs": 0,
+      "button_text": "暂停",
+      "button_state": "disabled",
+      "worker_alive": false,
+      "observed_at": 4569.7550202
+    },
+    {
+      "ticks": 1,
+      "runs": 1,
+      "button_text": "暂停",
+      "button_state": "normal",
+      "worker_alive": true,
+      "observed_at": 4612.8480881
+    },
+    {
+      "ticks": 39,
+      "runs": 1,
+      "button_text": "继续",
+      "button_state": "normal",
+      "worker_alive": true,
+      "observed_at": 4620.6314507
+    }
+  ]
+}

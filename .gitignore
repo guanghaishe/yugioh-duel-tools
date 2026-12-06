@@ -6,4 +6,5 @@ __pycache__/
 build/
 *.log
 .idea/
-.claude/
+.claude/worktrees/
+.claude/settings.local.json

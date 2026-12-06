@@ -1,0 +1,7 @@
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Verify timeouts, cancellation, and no blind continuation"}
+{"file": ".trellis/spec/backend/logging-guidelines.md", "reason": "Verify no sensitive configuration is logged"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Verify visual state progression and regression coverage"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Verify GUI behavior and maintainability"}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "Verify GUI state and worker lifecycle"}
+{"file": ".trellis/spec/guides/cross-layer-thinking-guide.md", "reason": "Verify configuration flows from UI to automation"}
+{"file": ".trellis/tasks/10-10-duel-links-r-card-exchange-skill/research/ui-flow-from-user-screenshots.md", "reason": "Verify implementation matches the user-confirmed UI sequence"}

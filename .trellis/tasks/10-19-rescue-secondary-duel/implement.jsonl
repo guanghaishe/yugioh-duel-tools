@@ -1,0 +1,19 @@
+{"file":".trellis/spec/backend/quality-guidelines.md","reason":"Bounded state progression, unknown detection failures and rescue overlays"}
+{"file":".trellis/spec/backend/task-control.md","reason":"Cooperative input checkpoints and re-observation after pause"}
+{"file":".trellis/spec/guides/code-reuse-thinking-guide.md","reason":"Share rescue selection across preparation entry points"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/screenshot-evidence.md","reason":"Existing page ownership anchors and native 90 pixel probe geometry"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/visible-rescue-section.md","reason":"Clipped-owner screenshot and independent rescue section ownership evidence"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/no-active-boss.md","reason":"No active boss is a confirmed summon state, with distinct permit item and bounded recovery"}
+{"file":".trellis/spec/frontend/index.md","reason":"Rescue-only X setting and Tk main-thread conventions"}
+{"file":".trellis/spec/backend/portal-return-interval.md","reason":"Successful-round counters, instance lifecycle and persisted interval validation"}
+{"file":".trellis/spec/guides/cross-layer-thinking-guide.md","reason":"X field propagation from UI through Config to worker and INI"}
+{"file":".trellis/spec/backend/rescue-rotation.md","reason":"Approved rotation scheduling, assistance waits, X persistence and success-only counters"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-24-overlay-failures.md","reason":"Real participants and matching failures, same-frame masking and late transition root causes"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-24-late-results-during-summon.md", "reason": "Recover late results after summon input without duplicate permit use"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-completed-rescue-banner.md", "reason": "Recognize and advance interactive completed-rescue result before participants"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-direct-summon-progress.md", "reason": "Accept later summon success when optional permit prompt is skipped"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-owned-raid-banner.md", "reason": "Owned-boss blue completion banner also requires input"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-summon-items.md", "reason": "User-authorized generic high-level summon fallback, positive double exhaustion and run-scoped continuous rescue"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-unmet-summon-condition.md", "reason": "Normal activity without immediate summon continues assistance instead of settlement error"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-summon-open-no-progress.md", "reason": "Reproduce ignored first open and recover only on stable clean preUse activity with shared budget"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-matching-context-handoff.md", "reason": "Preserve confirmed request across helper boundaries; long waits and actual battle-end handoff"}

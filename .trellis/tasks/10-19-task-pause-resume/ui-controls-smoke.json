@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "states": [
+    {
+      "step": "idle",
+      "text": "开始",
+      "state": "normal",
+      "runs": 0,
+      "ticks": 0
+    },
+    {
+      "step": "running",
+      "text": "暂停",
+      "state": "normal",
+      "runs": 1,
+      "ticks": 3
+    },
+    {
+      "step": "paused",
+      "text": "继续",
+      "state": "normal",
+      "runs": 1,
+      "ticks": 3
+    },
+    {
+      "step": "resumed_without_restart",
+      "text": "暂停",
+      "state": "normal",
+      "runs": 1,
+      "ticks": 4
+    },
+    {
+      "step": "stopped_while_paused",
+      "text": "开始",
+      "state": "normal",
+      "runs": 1,
+      "ticks": 4
+    },
+    {
+      "step": "finish",
+      "text": "开始",
+      "state": "normal",
+      "runs": 2,
+      "ticks": 4
+    },
+    {
+      "step": "error",
+      "text": "开始",
+      "state": "normal",
+      "runs": 3,
+      "ticks": 4
+    },
+    {
+      "step": "portal_checkbox_validation_and_config_roundtrip",
+      "every": 3
+    }
+  ],
+  "live_game_actions": false
+}

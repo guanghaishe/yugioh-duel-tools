@@ -1,0 +1,8 @@
+{"file": ".trellis/spec/backend/index.md", "reason": "Backend pre-development checklist for automation and configuration modules"}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Bounded retries, safe stopping, and domain error contracts"}
+{"file": ".trellis/spec/backend/logging-guidelines.md", "reason": "Structured logs without secrets"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Visual targeting and regression-test requirements"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "GUI layer pre-development checklist"}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "Tkinter configuration and worker state boundaries"}
+{"file": ".trellis/spec/guides/cross-layer-thinking-guide.md", "reason": "Keep GUI, config, automation, and tests synchronized"}
+{"file": ".trellis/tasks/10-10-duel-links-r-card-exchange-skill/research/ui-flow-from-user-screenshots.md", "reason": "Authoritative screenshot-derived filter, rarity-scroll, and sort flow"}

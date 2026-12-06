@@ -1,0 +1,18 @@
+{"file":".trellis/spec/backend/quality-guidelines.md","reason":"Verify only rescue pages probe lower control, bounded fallback and error safety"}
+{"file":".trellis/spec/backend/task-control.md","reason":"Verify fresh observation across pause and stop behavior"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/screenshot-evidence.md","reason":"Verify known attachment geometry and disclosure of live-test limits"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/visible-rescue-section.md","reason":"Verify native clipped-owner layout, aligned rescue section features and dedicated ordinary-entry crop"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/no-active-boss.md","reason":"Verify confirmed no-boss summon flow, resource-row targeting, bounded waits and original entry compatibility"}
+{"file":".trellis/spec/frontend/index.md","reason":"Review X controls and configuration synchronization"}
+{"file":".trellis/spec/backend/portal-return-interval.md","reason":"Review successful-only counters, old config compatibility and pause/reset behavior"}
+{"file":".trellis/spec/guides/cross-layer-thinking-guide.md","reason":"Verify matching X field contract across UI Config worker and INI"}
+{"file":".trellis/spec/backend/rescue-rotation.md","reason":"Review full rotation behavior, infinite assistance waits, confirmed settlement and GUI validation"}
+{"file":".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-24-overlay-failures.md","reason":"Verify same-frame result/matching priority, post-option/startup waiting and asynchronous settlement"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-24-late-results-during-summon.md", "reason": "Verify post-input result recovery and stage/resource idempotence"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-completed-rescue-banner.md", "reason": "Verify positive banner action, budget, actual click-required state transition and full settlement"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-direct-summon-progress.md", "reason": "Verify direct appeared continuation without repeated spending and live quota"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-owned-raid-banner.md", "reason": "Verify both interactive banners and exhausted live battle quota"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-summon-items.md", "reason": "User-authorized generic high-level summon fallback, positive double exhaustion and run-scoped continuous rescue"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-unmet-summon-condition.md", "reason": "Verify native unmet-condition state, stable settlement and continuous rescue without background input"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-summon-open-no-progress.md", "reason": "Verify bounded preUse entry retry for unchanged activity without replaying spending or trusting input submission"}
+{"file": ".trellis/tasks/10-19-rescue-secondary-duel/research/2026-10-25-matching-context-handoff.md", "reason": "Verify confirmed request lifetime, no waiting deadline, native victory handoff, unknown and old-result negatives"}

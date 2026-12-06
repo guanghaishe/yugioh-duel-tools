@@ -1,0 +1,22 @@
+# Duelist Road Area Unlock
+
+- The game can open the area list automatically after the first-clear reward and next-area unlock animation. Either `prepare()` or `after_duel()` can encounter this sequence.
+- During the wait for a duel button after clicking Roulette Start, handle a newly visible area reward or area list before checking for the duel button. Resume the round-entry checks after settlement. Use the pending duel if it is visible, or retry Start once using its freshly observed position after confirming the area HUD. Stop the task if area settlement interrupts both Start attempts.
+- Dismissing the reward or detecting the area list starts a pending transition. Skip clicks at remembered settlement coordinates during the transition. Confirm an unobscured area HUD and a round entry before resuming. Keep waits bounded even if the animation stalls.
+- The fragment collection notice can interrupt the transition. Use its visible Close button before checking round entry. Keep the transition pending until the HUD and entry are visible.
+- Story titles can replace the activity HUD during settlement, after Roulette Start, or between rounds. Recognize the enclosed cyan outline and centered yellow episode subtitle independently of the scenery. Derive the scale from the outline for the following dialogue controls. While the story is pending, skip remembered settlement coordinates. End the task on a persistent story or activity-page timeout so the worker does not repeat the same failed preparation for every remaining round.
+- When the list opened outside an intentional switch, reopen the card whose badge matches the last observed area HUD. Use a verified Back control if the current card cannot be confirmed.
+- Read `duelist_road_switch_area` (default `True`) and `duelist_road_laps_before_switch` (default `2`) from `[Settings]`. Missing or invalid values fall back to their defaults. Each `DuelistRoadDuel` run uses the settings captured when it is created.
+- The GUI enables the lap entry when automatic switching is checked. Require a positive integer at save and start while enabled. With switching disabled, retain the last valid lap count and keep automatic area-list recovery active without calling lap OCR.
+- The playable area HUD reports the lap in progress. After completing N laps it displays lap N + 1. Switch only when enabled and the readable HUD lap is at least N + 1. For the default of 2, stay on lap 2 and switch on lap 3. Select the adjacent unlocked card and confirm its badge after loading.
+- The list shows higher-numbered areas above the current one. Find Back relative to the portrait header, including when the portrait is centered inside a wide game window. An aligned menu logo and deadline can establish the list even when Back is clipped.
+- If the header clips the next badge, move the pointer into the verified list, scroll up, then inspect a fresh frame. On Windows PyAutoGUI forwards wheel deltas in units of 120 per notch. Repeat within the search budget until an unlocked badge is visible. The game can interpret a drag as a card click, so use the mouse wheel for list movement.
+- Regression coverage must include the reward, animation frames, automatic list, and return to the current area on lap 2. The cropped area-3 unlock capture exercises a missing full logo and clipped Back control, and confirms the location of the unlocked area-4 card.
+- Cover custom lap thresholds before and at the boundary, disabled switching during automatic area-list recovery, and saving and restoring both settings.
+
+## Roulette key exhaustion
+
+- `RoadFrame.has_insufficient_keys()` requires the gray `Roulette Start` lettering and an aligned red key count in the same frame. The number can vary. The two cues establish the disabled roulette even when the activity title is clipped.
+- Handle the disabled roulette during preparation, after settlement overlays clear, or when the selected area loads. End the task before using any settlement fallback position. A pending duel button takes priority when looking for a round entry. A missing Start match retains the ordinary bounded recovery path.
+- `DuelistRoadDuel.insufficient_keys` reports this terminal state to `YugiohGUI.worker_duelist_road`. The duel stops its remaining stages, and the worker breaks before starting another round.
+- Regress the disabled capture at different scales, normal Start, missing or misaligned cues, no fallback clicks during preparation and settlement, and no subsequent GUI round.
