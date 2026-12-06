@@ -1,0 +1,22 @@
+{
+  "dll_sha256": "c42d35d34ceb543b159c9b8c3d4e9a55243a5898d75a09efc0bf7d73b3cb5b26",
+  "说明": "最小字段验证配置，尚未完成真实写入与结算验收；不是已验证的9000分模式。",
+  "lp_verified": true,
+  "status": "运行时只读验证完成",
+  "证据": [
+    ".trellis/tasks/10-19-duel-score-trainer/research/current-layout.md",
+    ".trellis/tasks/10-19-duel-score-trainer/research/runtime-normal-mid.json",
+    ".trellis/tasks/10-19-duel-score-trainer/research/runtime-normal-result.json"
+  ],
+  "fields": [
+    {
+      "name": "单次最大战斗伤害",
+      "offset": 348,
+      "width": 4,
+      "value": 20000,
+      "player_relative": true,
+      "player_stride": 68,
+      "status": "运行时只读验证完成"
+    }
+  ]
+}

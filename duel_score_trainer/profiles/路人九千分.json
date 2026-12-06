@@ -1,0 +1,28 @@
+{
+  "dll_sha256": "66193d0d12f5fb5ef2fb9f5df1dfd6defae1432c9336ce6880e44190f7eb1ca7",
+  "说明": "沿用普通路人自动决斗的历史9000分配置。新版DLL已静态复核生命值、伤害统计和品质布局，实际结算待验证。",
+  "lp_verified": true,
+  "status": "历史实测且本版静态复核通过",
+  "fields": [
+    {
+      "name": "单次最大战斗伤害",
+      "offset": 348,
+      "width": 4,
+      "value": 20000,
+      "player_relative": true,
+      "player_stride": 68,
+      "status": "历史实测且本版静态复核通过"
+    }
+  ],
+  "quality": {
+    "minimum_count": 15,
+    "value": 3,
+    "status": "历史实测且本版静态复核通过"
+  },
+  "本版静态证据": ".trellis/tasks/10-19-duel-score-trainer/research/2026-11-30-版本适配.md",
+  "历史实战证据": [
+    ".trellis/tasks/10-19-duel-score-trainer/research/live-quality-1.json",
+    ".trellis/tasks/10-19-duel-score-trainer/research/runtime-quality-written.json",
+    ".trellis/tasks/10-19-duel-score-trainer/research/live-results.md"
+  ]
+}

@@ -1,0 +1,628 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CheatTable CheatEngineTableVersion="45"><CheatEntries /><UserdefinedSymbols /><LuaScript>local CONFIG = {["schema_version"]=1,["dll"]={["sha256"]="c42d35d34ceb543b159c9b8c3d4e9a55243a5898d75a09efc0bf7d73b3cb5b26",["image_base"]=6442450944,["image_size"]=22290432,["machine"]=34404},["root_pointer"]={["rva"]=21580112,["width"]=8,["status"]="静态定位完成",["references"]={{["export"]="DLL_SetWorkMemory",["entry_rva"]=12608,["body_rva"]=12608,["instruction_rva"]=12733,["instruction_size"]=7,["bytes"]="48 89 05 8C 17 49 01",["displacement"]=21567372,["target_rva"]=21580112,["direction"]="写入",["register"]="rax"},{["export"]="DLL_DuelResultGetData",["entry_rva"]=23648,["body_rva"]=42224,["instruction_rva"]=42259,["instruction_size"]=7,["bytes"]="4C 8B 15 36 A4 48 01",["displacement"]=21537846,["target_rva"]=21580112,["direction"]="读取",["register"]="r10"},{["export"]="DLL_DuelResultGetMemo",["entry_rva"]=23664,["body_rva"]=42848,["instruction_rva"]=42875,["instruction_size"]=7,["bytes"]="4C 8B 05 CE A1 48 01",["displacement"]=21537230,["target_rva"]=21580112,["direction"]="读取",["register"]="r8"},{["export"]="DLL_DuelResultGetMemo",["entry_rva"]=23664,["body_rva"]=42848,["instruction_rva"]=42973,["instruction_size"]=7,["bytes"]="4C 8B 2D 6C A1 48 01",["displacement"]=21537132,["target_rva"]=21580112,["direction"]="读取",["register"]="r13"},{["export"]="DLL_DuelResultGetMemo",["entry_rva"]=23664,["body_rva"]=42848,["instruction_rva"]=43153,["instruction_size"]=7,["bytes"]="4C 8B 2D B8 A0 48 01",["displacement"]=21536952,["target_rva"]=21580112,["direction"]="读取",["register"]="r13"},{["export"]="DLL_DuelResultGetMemo",["entry_rva"]=23664,["body_rva"]=42848,["instruction_rva"]=43260,["instruction_size"]=7,["bytes"]="48 8B 15 4D A0 48 01",["displacement"]=21536845,["target_rva"]=21580112,["direction"]="读取",["register"]="rdx"},{["export"]="DLL_DuelResultGetMemo",["entry_rva"]=23664,["body_rva"]=42848,["instruction_rva"]=43543,["instruction_size"]=7,["bytes"]="48 8B 0D 32 9F 48 01",["displacement"]=21536562,["target_rva"]=21580112,["direction"]="读取",["register"]="rcx"}}},["functions"]={["DLL_SetWorkMemory"]={["entry_rva"]=12608,["body_rva"]=12608,["signature_rva"]=12608,["entry_signature_hex"]="48 85 C9 75 06 B8 3C B4 35 00 C3 48 8D 81 C0 49",["signature_hex"]="48 85 C9 75 06 B8 3C B4 35 00 C3 48 8D 81 C0 49 00 00 48 89 0D 07 18 49 01 48 89 05 A8 17 49 01 48 05 30 15 00 00 48 89 05 B3 17 49 01 48 05 24 08 00 00 48 89 05 AE 17 49 01 48 83 C0 50 48 89 05 8B 17 49 01 48 83 C0 50 48 89 05 A8 17 49 01 48 05 A0 0D 00 00 48 89 05 93 17 49 01 48 05 54 02 00 00 48 89 05 96 17 49 01 48 05 88 00 00 00 48 89 05 61 17 49 01 48 05 A8 2C 35 00 48 89 05 8C 17 49 01 48 05 E8 02 00 00 48 89 05 87 17 49 01 48 05 94 07 00 00 48 89 05 6A 17 49 01 48 05 C8 04 00 00 48 89 05 5D 1A 49 01 33 C0 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=12608,["bytes"]="48 85 C9",["mnemonic"]="test",["operands"]="rcx, rcx"},{["rva"]=12611,["bytes"]="75 06",["mnemonic"]="jne",["operands"]="0x314b"},{["rva"]=12613,["bytes"]="B8 3C B4 35 00",["mnemonic"]="mov",["operands"]="eax, 0x35b43c"},{["rva"]=12618,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""},{["rva"]=12619,["bytes"]="48 8D 81 C0 49 00 00",["mnemonic"]="lea",["operands"]="rax, [rcx + 0x49c0]"},{["rva"]=12626,["bytes"]="48 89 0D 07 18 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x1491807], rcx"},{["rva"]=12633,["bytes"]="48 89 05 A8 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x14917a8], rax"},{["rva"]=12640,["bytes"]="48 05 30 15 00 00",["mnemonic"]="add",["operands"]="rax, 0x1530"},{["rva"]=12646,["bytes"]="48 89 05 B3 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x14917b3], rax"},{["rva"]=12653,["bytes"]="48 05 24 08 00 00",["mnemonic"]="add",["operands"]="rax, 0x824"},{["rva"]=12659,["bytes"]="48 89 05 AE 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x14917ae], rax"},{["rva"]=12666,["bytes"]="48 83 C0 50",["mnemonic"]="add",["operands"]="rax, 0x50"},{["rva"]=12670,["bytes"]="48 89 05 8B 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x149178b], rax"},{["rva"]=12677,["bytes"]="48 83 C0 50",["mnemonic"]="add",["operands"]="rax, 0x50"},{["rva"]=12681,["bytes"]="48 89 05 A8 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x14917a8], rax"},{["rva"]=12688,["bytes"]="48 05 A0 0D 00 00",["mnemonic"]="add",["operands"]="rax, 0xda0"},{["rva"]=12694,["bytes"]="48 89 05 93 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x1491793], rax"},{["rva"]=12701,["bytes"]="48 05 54 02 00 00",["mnemonic"]="add",["operands"]="rax, 0x254"},{["rva"]=12707,["bytes"]="48 89 05 96 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x1491796], rax"},{["rva"]=12714,["bytes"]="48 05 88 00 00 00",["mnemonic"]="add",["operands"]="rax, 0x88"},{["rva"]=12720,["bytes"]="48 89 05 61 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x1491761], rax"},{["rva"]=12727,["bytes"]="48 05 A8 2C 35 00",["mnemonic"]="add",["operands"]="rax, 0x352ca8"},{["rva"]=12733,["bytes"]="48 89 05 8C 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x149178c], rax"},{["rva"]=12740,["bytes"]="48 05 E8 02 00 00",["mnemonic"]="add",["operands"]="rax, 0x2e8"},{["rva"]=12746,["bytes"]="48 89 05 87 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x1491787], rax"},{["rva"]=12753,["bytes"]="48 05 94 07 00 00",["mnemonic"]="add",["operands"]="rax, 0x794"},{["rva"]=12759,["bytes"]="48 89 05 6A 17 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x149176a], rax"},{["rva"]=12766,["bytes"]="48 05 C8 04 00 00",["mnemonic"]="add",["operands"]="rax, 0x4c8"},{["rva"]=12772,["bytes"]="48 89 05 5D 1A 49 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x1491a5d], rax"},{["rva"]=12779,["bytes"]="33 C0",["mnemonic"]="xor",["operands"]="eax, eax"},{["rva"]=12781,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelResultGetData"]={["entry_rva"]=23648,["body_rva"]=42224,["signature_rva"]=42224,["entry_signature_hex"]="E9 8B 48 00 00 CC CC CC CC CC CC CC CC CC CC CC",["signature_hex"]="48 89 5C 24 20 57 48 83 EC 30 48 63 F9 48 8B DA 48 85 D2 0F 84 47 02 00 00 48 89 74 24 50 E8 4D FE FF FF 4C 8B 15 36 A4 48 01 44 8B D8 48 6B CF 44 66 0F 6E D0 66 0F 70 D2 00 49 8D 92 28 01 00 00 C7 03 38 43 01 00 C7 43 04 11 00 00 00 4C 8B CF 48 03 D1 48 8B CB 48 2B CA 4C 8D 42 44 66 90 0F B6 02 88 44 11 08 48 FF C2 49 3B D0 75 F1 49 69 C9 96 00 00 00 48 8B D3 C7 43 4C 4B 00 00 00 48 81 C1 B0 01 00 00 49 03 CA 48 2B D1 4C 8D 81 96 00 00 00 0F 1F 40 00 0F 1F 84 00 00 00 00 00 0F B6 01 88 44 0A 50 48 FF C1 49 3B C8 75 F1 49 8D 8A DC 02 00 00 C7 83 E8 00 00 00 01 00 00 00 48 8D 0C B9 48 8B D3 4C 8D 41 04 48 2B D1 66 90 0F B6 01 88 84 11 EC 00 00 00 48 FF C1 49 3B C8 75 EE 4C 8B 05 87 A3 48 01 48 8D 35 A0 A3 48 01 4C 8B 15 61 A3 48 01 41 83 E1 01 4D 69 C9 D4 13 00 00 41 0F B7 02 4D 03 C8 41 33 01 89 83 F0 00 00 00 B8 AB AA AA 2A F7 EF 8B C2 C1 E8 1F 03 D0 8B C7 8D 0C 52 03 C9 2B C1 48 98 48 8D 04 40 48 C1 E0 05 8B 44 30 38 89 83 F4 00 00 00 41 8B 82 C4 04 00 00 89 83 F8 00 00 00 41 8B 82 C0 04 00 00 89 83 FC 00 00 00 41 8B 80 04 48 00 00 89 83 00 01 00 00 41 8B 41 10 89 83 04 01 00 00 41 8B 80 24 48 00 00 89 83 08 01 00 00 41 8B 41 14 89 83 0C 01 00 00 B8 FF FF FF FF 2B C7 83 E0 01 48 69 C0 D4 13 00 00 42 8B 4C 00 14 89 8B 10 01 00 00 41 8B 49 1C 89 8B 14 01 00 00 42 8B 4C 00 1C 89 8B 18 01 00 00 41 0F B7 0A 42 33 0C 00 89 8B 1C 01 00 00 42 8B 4C 00 10 B8 AB AA AA 2A 89 8B 20 01 00 00 8D 4F 02 F7 E9 8B C2 C1 E8 1F 03 D0 8D 04 52 03 C0 2B C8 48 63 C1 B9 04 00 00 00 48 8D 04 40 48 C1 E0 05 8B 44 30 38 48 8B 74 24 50 89 83 24 01 00 00 48 8D 43 20 66 0F 1F 44 00 00 F3 0F 6F 40 E0 48 8D 40 40 0F 57 C2 F3 0F 7F 40 A0 F3 0F 6F 40 B0 0F 57 C2 F3 0F 7F 40 B0 F3 0F 6F 48 C0 0F 57 CA F3 0F 7F 48 C0 F3 0F 6F 40 D0 0F 57 C2 F3 0F 7F 40 D0 48 83 E9 01 75 C2 B8 40 00 00 00 44 31 1C 83 48 FF C0 48 83 F8 4A 7C F3 48 8B 5C 24 58 B8 4A 00 00 00 48 83 C4 30 5F C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=42224,["bytes"]="48 89 5C 24 20",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x20], rbx"},{["rva"]=42229,["bytes"]="57",["mnemonic"]="push",["operands"]="rdi"},{["rva"]=42230,["bytes"]="48 83 EC 30",["mnemonic"]="sub",["operands"]="rsp, 0x30"},{["rva"]=42234,["bytes"]="48 63 F9",["mnemonic"]="movsxd",["operands"]="rdi, ecx"},{["rva"]=42237,["bytes"]="48 8B DA",["mnemonic"]="mov",["operands"]="rbx, rdx"},{["rva"]=42240,["bytes"]="48 85 D2",["mnemonic"]="test",["operands"]="rdx, rdx"},{["rva"]=42243,["bytes"]="0F 84 47 02 00 00",["mnemonic"]="je",["operands"]="0xa750"},{["rva"]=42249,["bytes"]="48 89 74 24 50",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x50], rsi"},{["rva"]=42254,["bytes"]="E8 4D FE FF FF",["mnemonic"]="call",["operands"]="0xa360"},{["rva"]=42259,["bytes"]="4C 8B 15 36 A4 48 01",["mnemonic"]="mov",["operands"]="r10, qword ptr [rip + 0x148a436]"},{["rva"]=42266,["bytes"]="44 8B D8",["mnemonic"]="mov",["operands"]="r11d, eax"},{["rva"]=42269,["bytes"]="48 6B CF 44",["mnemonic"]="imul",["operands"]="rcx, rdi, 0x44"},{["rva"]=42273,["bytes"]="66 0F 6E D0",["mnemonic"]="movd",["operands"]="xmm2, eax"},{["rva"]=42277,["bytes"]="66 0F 70 D2 00",["mnemonic"]="pshufd",["operands"]="xmm2, xmm2, 0"},{["rva"]=42282,["bytes"]="49 8D 92 28 01 00 00",["mnemonic"]="lea",["operands"]="rdx, [r10 + 0x128]"},{["rva"]=42289,["bytes"]="C7 03 38 43 01 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx], 0x14338"},{["rva"]=42295,["bytes"]="C7 43 04 11 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 4], 0x11"},{["rva"]=42302,["bytes"]="4C 8B CF",["mnemonic"]="mov",["operands"]="r9, rdi"},{["rva"]=42305,["bytes"]="48 03 D1",["mnemonic"]="add",["operands"]="rdx, rcx"},{["rva"]=42308,["bytes"]="48 8B CB",["mnemonic"]="mov",["operands"]="rcx, rbx"},{["rva"]=42311,["bytes"]="48 2B CA",["mnemonic"]="sub",["operands"]="rcx, rdx"},{["rva"]=42314,["bytes"]="4C 8D 42 44",["mnemonic"]="lea",["operands"]="r8, [rdx + 0x44]"},{["rva"]=42318,["bytes"]="66 90",["mnemonic"]="nop",["operands"]=""},{["rva"]=42320,["bytes"]="0F B6 02",["mnemonic"]="movzx",["operands"]="eax, byte ptr [rdx]"},{["rva"]=42323,["bytes"]="88 44 11 08",["mnemonic"]="mov",["operands"]="byte ptr [rcx + rdx + 8], al"},{["rva"]=42327,["bytes"]="48 FF C2",["mnemonic"]="inc",["operands"]="rdx"},{["rva"]=42330,["bytes"]="49 3B D0",["mnemonic"]="cmp",["operands"]="rdx, r8"},{["rva"]=42333,["bytes"]="75 F1",["mnemonic"]="jne",["operands"]="0xa550"},{["rva"]=42335,["bytes"]="49 69 C9 96 00 00 00",["mnemonic"]="imul",["operands"]="rcx, r9, 0x96"},{["rva"]=42342,["bytes"]="48 8B D3",["mnemonic"]="mov",["operands"]="rdx, rbx"},{["rva"]=42345,["bytes"]="C7 43 4C 4B 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x4c], 0x4b"},{["rva"]=42352,["bytes"]="48 81 C1 B0 01 00 00",["mnemonic"]="add",["operands"]="rcx, 0x1b0"},{["rva"]=42359,["bytes"]="49 03 CA",["mnemonic"]="add",["operands"]="rcx, r10"},{["rva"]=42362,["bytes"]="48 2B D1",["mnemonic"]="sub",["operands"]="rdx, rcx"},{["rva"]=42365,["bytes"]="4C 8D 81 96 00 00 00",["mnemonic"]="lea",["operands"]="r8, [rcx + 0x96]"},{["rva"]=42372,["bytes"]="0F 1F 40 00",["mnemonic"]="nop",["operands"]="dword ptr [rax]"},{["rva"]=42376,["bytes"]="0F 1F 84 00 00 00 00 00",["mnemonic"]="nop",["operands"]="dword ptr [rax + rax]"},{["rva"]=42384,["bytes"]="0F B6 01",["mnemonic"]="movzx",["operands"]="eax, byte ptr [rcx]"},{["rva"]=42387,["bytes"]="88 44 0A 50",["mnemonic"]="mov",["operands"]="byte ptr [rdx + rcx + 0x50], al"},{["rva"]=42391,["bytes"]="48 FF C1",["mnemonic"]="inc",["operands"]="rcx"},{["rva"]=42394,["bytes"]="49 3B C8",["mnemonic"]="cmp",["operands"]="rcx, r8"},{["rva"]=42397,["bytes"]="75 F1",["mnemonic"]="jne",["operands"]="0xa590"},{["rva"]=42399,["bytes"]="49 8D 8A DC 02 00 00",["mnemonic"]="lea",["operands"]="rcx, [r10 + 0x2dc]"},{["rva"]=42406,["bytes"]="C7 83 E8 00 00 00 01 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0xe8], 1"},{["rva"]=42416,["bytes"]="48 8D 0C B9",["mnemonic"]="lea",["operands"]="rcx, [rcx + rdi*4]"},{["rva"]=42420,["bytes"]="48 8B D3",["mnemonic"]="mov",["operands"]="rdx, rbx"},{["rva"]=42423,["bytes"]="4C 8D 41 04",["mnemonic"]="lea",["operands"]="r8, [rcx + 4]"},{["rva"]=42427,["bytes"]="48 2B D1",["mnemonic"]="sub",["operands"]="rdx, rcx"},{["rva"]=42430,["bytes"]="66 90",["mnemonic"]="nop",["operands"]=""},{["rva"]=42432,["bytes"]="0F B6 01",["mnemonic"]="movzx",["operands"]="eax, byte ptr [rcx]"},{["rva"]=42435,["bytes"]="88 84 11 EC 00 00 00",["mnemonic"]="mov",["operands"]="byte ptr [rcx + rdx + 0xec], al"},{["rva"]=42442,["bytes"]="48 FF C1",["mnemonic"]="inc",["operands"]="rcx"},{["rva"]=42445,["bytes"]="49 3B C8",["mnemonic"]="cmp",["operands"]="rcx, r8"},{["rva"]=42448,["bytes"]="75 EE",["mnemonic"]="jne",["operands"]="0xa5c0"},{["rva"]=42450,["bytes"]="4C 8B 05 87 A3 48 01",["mnemonic"]="mov",["operands"]="r8, qword ptr [rip + 0x148a387]"},{["rva"]=42457,["bytes"]="48 8D 35 A0 A3 48 01",["mnemonic"]="lea",["operands"]="rsi, [rip + 0x148a3a0]"},{["rva"]=42464,["bytes"]="4C 8B 15 61 A3 48 01",["mnemonic"]="mov",["operands"]="r10, qword ptr [rip + 0x148a361]"},{["rva"]=42471,["bytes"]="41 83 E1 01",["mnemonic"]="and",["operands"]="r9d, 1"},{["rva"]=42475,["bytes"]="4D 69 C9 D4 13 00 00",["mnemonic"]="imul",["operands"]="r9, r9, 0x13d4"},{["rva"]=42482,["bytes"]="41 0F B7 02",["mnemonic"]="movzx",["operands"]="eax, word ptr [r10]"},{["rva"]=42486,["bytes"]="4D 03 C8",["mnemonic"]="add",["operands"]="r9, r8"},{["rva"]=42489,["bytes"]="41 33 01",["mnemonic"]="xor",["operands"]="eax, dword ptr [r9]"},{["rva"]=42492,["bytes"]="89 83 F0 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0xf0], eax"},{["rva"]=42498,["bytes"]="B8 AB AA AA 2A",["mnemonic"]="mov",["operands"]="eax, 0x2aaaaaab"},{["rva"]=42503,["bytes"]="F7 EF",["mnemonic"]="imul",["operands"]="edi"},{["rva"]=42505,["bytes"]="8B C2",["mnemonic"]="mov",["operands"]="eax, edx"},{["rva"]=42507,["bytes"]="C1 E8 1F",["mnemonic"]="shr",["operands"]="eax, 0x1f"},{["rva"]=42510,["bytes"]="03 D0",["mnemonic"]="add",["operands"]="edx, eax"},{["rva"]=42512,["bytes"]="8B C7",["mnemonic"]="mov",["operands"]="eax, edi"},{["rva"]=42514,["bytes"]="8D 0C 52",["mnemonic"]="lea",["operands"]="ecx, [rdx + rdx*2]"},{["rva"]=42517,["bytes"]="03 C9",["mnemonic"]="add",["operands"]="ecx, ecx"},{["rva"]=42519,["bytes"]="2B C1",["mnemonic"]="sub",["operands"]="eax, ecx"},{["rva"]=42521,["bytes"]="48 98",["mnemonic"]="cdqe",["operands"]=""},{["rva"]=42523,["bytes"]="48 8D 04 40",["mnemonic"]="lea",["operands"]="rax, [rax + rax*2]"},{["rva"]=42527,["bytes"]="48 C1 E0 05",["mnemonic"]="shl",["operands"]="rax, 5"},{["rva"]=42531,["bytes"]="8B 44 30 38",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + rsi + 0x38]"},{["rva"]=42535,["bytes"]="89 83 F4 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0xf4], eax"},{["rva"]=42541,["bytes"]="41 8B 82 C4 04 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [r10 + 0x4c4]"},{["rva"]=42548,["bytes"]="89 83 F8 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0xf8], eax"},{["rva"]=42554,["bytes"]="41 8B 82 C0 04 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [r10 + 0x4c0]"},{["rva"]=42561,["bytes"]="89 83 FC 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0xfc], eax"},{["rva"]=42567,["bytes"]="41 8B 80 04 48 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [r8 + 0x4804]"},{["rva"]=42574,["bytes"]="89 83 00 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x100], eax"},{["rva"]=42580,["bytes"]="41 8B 41 10",["mnemonic"]="mov",["operands"]="eax, dword ptr [r9 + 0x10]"},{["rva"]=42584,["bytes"]="89 83 04 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x104], eax"},{["rva"]=42590,["bytes"]="41 8B 80 24 48 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [r8 + 0x4824]"},{["rva"]=42597,["bytes"]="89 83 08 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x108], eax"},{["rva"]=42603,["bytes"]="41 8B 41 14",["mnemonic"]="mov",["operands"]="eax, dword ptr [r9 + 0x14]"},{["rva"]=42607,["bytes"]="89 83 0C 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x10c], eax"},{["rva"]=42613,["bytes"]="B8 FF FF FF FF",["mnemonic"]="mov",["operands"]="eax, 0xffffffff"},{["rva"]=42618,["bytes"]="2B C7",["mnemonic"]="sub",["operands"]="eax, edi"},{["rva"]=42620,["bytes"]="83 E0 01",["mnemonic"]="and",["operands"]="eax, 1"},{["rva"]=42623,["bytes"]="48 69 C0 D4 13 00 00",["mnemonic"]="imul",["operands"]="rax, rax, 0x13d4"},{["rva"]=42630,["bytes"]="42 8B 4C 00 14",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rax + r8 + 0x14]"},{["rva"]=42635,["bytes"]="89 8B 10 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x110], ecx"},{["rva"]=42641,["bytes"]="41 8B 49 1C",["mnemonic"]="mov",["operands"]="ecx, dword ptr [r9 + 0x1c]"},{["rva"]=42645,["bytes"]="89 8B 14 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x114], ecx"},{["rva"]=42651,["bytes"]="42 8B 4C 00 1C",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rax + r8 + 0x1c]"},{["rva"]=42656,["bytes"]="89 8B 18 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x118], ecx"},{["rva"]=42662,["bytes"]="41 0F B7 0A",["mnemonic"]="movzx",["operands"]="ecx, word ptr [r10]"},{["rva"]=42666,["bytes"]="42 33 0C 00",["mnemonic"]="xor",["operands"]="ecx, dword ptr [rax + r8]"},{["rva"]=42670,["bytes"]="89 8B 1C 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x11c], ecx"},{["rva"]=42676,["bytes"]="42 8B 4C 00 10",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rax + r8 + 0x10]"},{["rva"]=42681,["bytes"]="B8 AB AA AA 2A",["mnemonic"]="mov",["operands"]="eax, 0x2aaaaaab"},{["rva"]=42686,["bytes"]="89 8B 20 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x120], ecx"},{["rva"]=42692,["bytes"]="8D 4F 02",["mnemonic"]="lea",["operands"]="ecx, [rdi + 2]"},{["rva"]=42695,["bytes"]="F7 E9",["mnemonic"]="imul",["operands"]="ecx"},{["rva"]=42697,["bytes"]="8B C2",["mnemonic"]="mov",["operands"]="eax, edx"},{["rva"]=42699,["bytes"]="C1 E8 1F",["mnemonic"]="shr",["operands"]="eax, 0x1f"},{["rva"]=42702,["bytes"]="03 D0",["mnemonic"]="add",["operands"]="edx, eax"},{["rva"]=42704,["bytes"]="8D 04 52",["mnemonic"]="lea",["operands"]="eax, [rdx + rdx*2]"},{["rva"]=42707,["bytes"]="03 C0",["mnemonic"]="add",["operands"]="eax, eax"},{["rva"]=42709,["bytes"]="2B C8",["mnemonic"]="sub",["operands"]="ecx, eax"},{["rva"]=42711,["bytes"]="48 63 C1",["mnemonic"]="movsxd",["operands"]="rax, ecx"},{["rva"]=42714,["bytes"]="B9 04 00 00 00",["mnemonic"]="mov",["operands"]="ecx, 4"},{["rva"]=42719,["bytes"]="48 8D 04 40",["mnemonic"]="lea",["operands"]="rax, [rax + rax*2]"},{["rva"]=42723,["bytes"]="48 C1 E0 05",["mnemonic"]="shl",["operands"]="rax, 5"},{["rva"]=42727,["bytes"]="8B 44 30 38",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + rsi + 0x38]"},{["rva"]=42731,["bytes"]="48 8B 74 24 50",["mnemonic"]="mov",["operands"]="rsi, qword ptr [rsp + 0x50]"},{["rva"]=42736,["bytes"]="89 83 24 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rbx + 0x124], eax"},{["rva"]=42742,["bytes"]="48 8D 43 20",["mnemonic"]="lea",["operands"]="rax, [rbx + 0x20]"},{["rva"]=42746,["bytes"]="66 0F 1F 44 00 00",["mnemonic"]="nop",["operands"]="word ptr [rax + rax]"},{["rva"]=42752,["bytes"]="F3 0F 6F 40 E0",["mnemonic"]="movdqu",["operands"]="xmm0, xmmword ptr [rax - 0x20]"},{["rva"]=42757,["bytes"]="48 8D 40 40",["mnemonic"]="lea",["operands"]="rax, [rax + 0x40]"},{["rva"]=42761,["bytes"]="0F 57 C2",["mnemonic"]="xorps",["operands"]="xmm0, xmm2"},{["rva"]=42764,["bytes"]="F3 0F 7F 40 A0",["mnemonic"]="movdqu",["operands"]="xmmword ptr [rax - 0x60], xmm0"},{["rva"]=42769,["bytes"]="F3 0F 6F 40 B0",["mnemonic"]="movdqu",["operands"]="xmm0, xmmword ptr [rax - 0x50]"},{["rva"]=42774,["bytes"]="0F 57 C2",["mnemonic"]="xorps",["operands"]="xmm0, xmm2"},{["rva"]=42777,["bytes"]="F3 0F 7F 40 B0",["mnemonic"]="movdqu",["operands"]="xmmword ptr [rax - 0x50], xmm0"},{["rva"]=42782,["bytes"]="F3 0F 6F 48 C0",["mnemonic"]="movdqu",["operands"]="xmm1, xmmword ptr [rax - 0x40]"},{["rva"]=42787,["bytes"]="0F 57 CA",["mnemonic"]="xorps",["operands"]="xmm1, xmm2"},{["rva"]=42790,["bytes"]="F3 0F 7F 48 C0",["mnemonic"]="movdqu",["operands"]="xmmword ptr [rax - 0x40], xmm1"},{["rva"]=42795,["bytes"]="F3 0F 6F 40 D0",["mnemonic"]="movdqu",["operands"]="xmm0, xmmword ptr [rax - 0x30]"},{["rva"]=42800,["bytes"]="0F 57 C2",["mnemonic"]="xorps",["operands"]="xmm0, xmm2"},{["rva"]=42803,["bytes"]="F3 0F 7F 40 D0",["mnemonic"]="movdqu",["operands"]="xmmword ptr [rax - 0x30], xmm0"},{["rva"]=42808,["bytes"]="48 83 E9 01",["mnemonic"]="sub",["operands"]="rcx, 1"},{["rva"]=42812,["bytes"]="75 C2",["mnemonic"]="jne",["operands"]="0xa700"},{["rva"]=42814,["bytes"]="B8 40 00 00 00",["mnemonic"]="mov",["operands"]="eax, 0x40"},{["rva"]=42819,["bytes"]="44 31 1C 83",["mnemonic"]="xor",["operands"]="dword ptr [rbx + rax*4], r11d"},{["rva"]=42823,["bytes"]="48 FF C0",["mnemonic"]="inc",["operands"]="rax"},{["rva"]=42826,["bytes"]="48 83 F8 4A",["mnemonic"]="cmp",["operands"]="rax, 0x4a"},{["rva"]=42830,["bytes"]="7C F3",["mnemonic"]="jl",["operands"]="0xa743"},{["rva"]=42832,["bytes"]="48 8B 5C 24 58",["mnemonic"]="mov",["operands"]="rbx, qword ptr [rsp + 0x58]"},{["rva"]=42837,["bytes"]="B8 4A 00 00 00",["mnemonic"]="mov",["operands"]="eax, 0x4a"},{["rva"]=42842,["bytes"]="48 83 C4 30",["mnemonic"]="add",["operands"]="rsp, 0x30"},{["rva"]=42846,["bytes"]="5F",["mnemonic"]="pop",["operands"]="rdi"},{["rva"]=42847,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelResultGetMemo"]={["entry_rva"]=23664,["body_rva"]=42848,["signature_rva"]=42848,["entry_signature_hex"]="E9 EB 4A 00 00 CC CC CC CC CC CC CC CC CC CC CC",["signature_hex"]="4C 8B DC 49 89 53 10 89 4C 24 08 48 83 EC 68 48 63 C1 48 85 D2 0F 84 69 03 00 00 4C 8B 05 CE A1 48 01 C7 02 11 00 00 00 48 6B C0 44 49 89 5B F8 49 89 6B F0 49 89 73 E8 49 89 7B E0 42 8B 8C 00 28 01 00 00 89 4A 04 89 0C 24 42 8B 8C 00 2C 01 00 00 89 4A 08 4D 89 63 D8 4D 89 6B D0 46 8B AC 00 30 01 00 00 44 89 6A 0C 46 8B A4 00 34 01 00 00 44 89 62 10 44 89 AC 24 80 00 00 00 4C 8B 2D 6C A1 48 01 89 8C 24 88 00 00 00 48 8B 4C 24 78 4D 89 73 C8 4D 89 7B C0 46 8B BC 00 38 01 00 00 44 89 7A 14 46 8B B4 00 3C 01 00 00 44 89 72 18 42 8B AC 00 40 01 00 00 89 6A 1C 42 8B B4 00 44 01 00 00 89 72 20 42 8B BC 00 48 01 00 00 89 7A 24 42 8B 9C 00 4C 01 00 00 89 5A 28 46 8B 9C 00 50 01 00 00 44 89 5A 2C 46 8B 94 00 54 01 00 00 44 89 52 30 46 8B 8C 00 58 01 00 00 44 89 4A 34 46 8B 84 00 5C 01 00 00 44 89 42 38 42 8B 94 28 60 01 00 00 89 51 3C 42 8B 8C 28 64 01 00 00 4C 8B 6C 24 78 48 C7 44 24 10 05 00 00 00 41 89 4D 40 4C 8B 2D B8 A0 48 01 42 8B 84 28 68 01 00 00 4C 8B 6C 24 78 41 89 45 44 03 C1 03 C2 48 63 54 24 70 41 03 C0 41 03 C1 41 03 C2 41 03 C3 03 C3 03 C7 03 C6 03 C5 41 03 C6 41 03 C7 41 03 C4 03 84 24 80 00 00 00 03 84 24 88 00 00 00 03 04 24 89 84 24 80 00 00 00 49 8B C5 48 8D 48 54 C7 40 48 4B 00 00 00 48 69 C2 96 00 00 00 48 8B 15 4D A0 48 01 48 81 C2 B2 01 00 00 48 89 0C 24 48 03 C2 48 89 44 24 08 66 66 0F 1F 84 00 00 00 00 00 44 0F B7 68 FE 44 89 69 F8 0F B7 18 89 59 FC 44 0F B7 60 02 44 89 21 44 0F B7 78 04 44 89 79 04 44 0F B7 70 06 44 89 71 08 0F B7 68 08 89 69 0C 0F B7 70 0A 89 71 10 0F B7 78 0C 89 79 14 44 0F B7 58 0E 44 89 59 18 44 0F B7 50 10 44 89 51 1C 44 0F B7 48 12 44 89 49 20 44 0F B7 40 14 44 89 41 24 0F B7 50 16 89 51 28 0F B7 48 18 48 8B 04 24 44 89 AC 24 88 00 00 00 4C 8B 2C 24 89 48 2C 48 8B 44 24 08 0F B7 40 1A 41 89 45 30 03 C3 03 C1 49 8B CD 03 C2 48 83 C1 3C 8B 94 24 80 00 00 00 41 03 C0 4C 8B 44 24 10 41 03 C1 41 03 C2 48 89 0C 24 41 03 C3 03 C7 03 C6 03 C5 41 03 C6 41 03 C7 41 03 C4 03 84 24 88 00 00 00 03 D0 48 8B 44 24 08 48 83 C0 1E 89 94 24 80 00 00 00 49 83 E8 01 48 89 44 24 08 4C 89 44 24 10 0F 85 0E FF FF FF 4C 8B 4C 24 78 48 8B 0D 32 9F 48 01 4D 8B C1 48 63 44 24 70 4C 8B 7C 24 28 4C 8B D8 4C 8B 74 24 30 4C 8B 6C 24 38 4C 8B 64 24 40 48 8B 7C 24 48 48 8B 74 24 50 48 8B 6C 24 58 48 8B 5C 24 60 41 C7 81 78 01 00 00 01 00 00 00 8B 84 81 DC 02 00 00 03 D0 49 C1 E3 06 4C 03 D9 41 89 81 7C 01 00 00 41 C7 81 80 01 00 00 10 00 00 00 49 8D 4B 28 4C 8D 51 40 4C 2B C1 0F 1F 80 00 00 00 00 0F B6 01 41 88 84 08 84 01 00 00 48 FF C1 49 3B CA 75 ED 4D 8D 81 C4 01 00 00 49 8D 83 A8 00 00 00 41 C7 00 10 00 00 00 4C 2B C0 4C 8D 50 40 90 0F B6 08 41 88 4C 00 04 48 FF C0 49 3B C2 75 F0 85 D2 74 09 48 8B 05 6D 9E 48 01 33 10 41 89 91 08 02 00 00 B8 83 00 00 00 48 83 C4 68 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=42848,["bytes"]="4C 8B DC",["mnemonic"]="mov",["operands"]="r11, rsp"},{["rva"]=42851,["bytes"]="49 89 53 10",["mnemonic"]="mov",["operands"]="qword ptr [r11 + 0x10], rdx"},{["rva"]=42855,["bytes"]="89 4C 24 08",["mnemonic"]="mov",["operands"]="dword ptr [rsp + 8], ecx"},{["rva"]=42859,["bytes"]="48 83 EC 68",["mnemonic"]="sub",["operands"]="rsp, 0x68"},{["rva"]=42863,["bytes"]="48 63 C1",["mnemonic"]="movsxd",["operands"]="rax, ecx"},{["rva"]=42866,["bytes"]="48 85 D2",["mnemonic"]="test",["operands"]="rdx, rdx"},{["rva"]=42869,["bytes"]="0F 84 69 03 00 00",["mnemonic"]="je",["operands"]="0xaae4"},{["rva"]=42875,["bytes"]="4C 8B 05 CE A1 48 01",["mnemonic"]="mov",["operands"]="r8, qword ptr [rip + 0x148a1ce]"},{["rva"]=42882,["bytes"]="C7 02 11 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rdx], 0x11"},{["rva"]=42888,["bytes"]="48 6B C0 44",["mnemonic"]="imul",["operands"]="rax, rax, 0x44"},{["rva"]=42892,["bytes"]="49 89 5B F8",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 8], rbx"},{["rva"]=42896,["bytes"]="49 89 6B F0",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 0x10], rbp"},{["rva"]=42900,["bytes"]="49 89 73 E8",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 0x18], rsi"},{["rva"]=42904,["bytes"]="49 89 7B E0",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 0x20], rdi"},{["rva"]=42908,["bytes"]="42 8B 8C 00 28 01 00 00",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rax + r8 + 0x128]"},{["rva"]=42916,["bytes"]="89 4A 04",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 4], ecx"},{["rva"]=42919,["bytes"]="89 0C 24",["mnemonic"]="mov",["operands"]="dword ptr [rsp], ecx"},{["rva"]=42922,["bytes"]="42 8B 8C 00 2C 01 00 00",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rax + r8 + 0x12c]"},{["rva"]=42930,["bytes"]="89 4A 08",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 8], ecx"},{["rva"]=42933,["bytes"]="4D 89 63 D8",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 0x28], r12"},{["rva"]=42937,["bytes"]="4D 89 6B D0",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 0x30], r13"},{["rva"]=42941,["bytes"]="46 8B AC 00 30 01 00 00",["mnemonic"]="mov",["operands"]="r13d, dword ptr [rax + r8 + 0x130]"},{["rva"]=42949,["bytes"]="44 89 6A 0C",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0xc], r13d"},{["rva"]=42953,["bytes"]="46 8B A4 00 34 01 00 00",["mnemonic"]="mov",["operands"]="r12d, dword ptr [rax + r8 + 0x134]"},{["rva"]=42961,["bytes"]="44 89 62 10",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x10], r12d"},{["rva"]=42965,["bytes"]="44 89 AC 24 80 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rsp + 0x80], r13d"},{["rva"]=42973,["bytes"]="4C 8B 2D 6C A1 48 01",["mnemonic"]="mov",["operands"]="r13, qword ptr [rip + 0x148a16c]"},{["rva"]=42980,["bytes"]="89 8C 24 88 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rsp + 0x88], ecx"},{["rva"]=42987,["bytes"]="48 8B 4C 24 78",["mnemonic"]="mov",["operands"]="rcx, qword ptr [rsp + 0x78]"},{["rva"]=42992,["bytes"]="4D 89 73 C8",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 0x38], r14"},{["rva"]=42996,["bytes"]="4D 89 7B C0",["mnemonic"]="mov",["operands"]="qword ptr [r11 - 0x40], r15"},{["rva"]=43000,["bytes"]="46 8B BC 00 38 01 00 00",["mnemonic"]="mov",["operands"]="r15d, dword ptr [rax + r8 + 0x138]"},{["rva"]=43008,["bytes"]="44 89 7A 14",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x14], r15d"},{["rva"]=43012,["bytes"]="46 8B B4 00 3C 01 00 00",["mnemonic"]="mov",["operands"]="r14d, dword ptr [rax + r8 + 0x13c]"},{["rva"]=43020,["bytes"]="44 89 72 18",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x18], r14d"},{["rva"]=43024,["bytes"]="42 8B AC 00 40 01 00 00",["mnemonic"]="mov",["operands"]="ebp, dword ptr [rax + r8 + 0x140]"},{["rva"]=43032,["bytes"]="89 6A 1C",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x1c], ebp"},{["rva"]=43035,["bytes"]="42 8B B4 00 44 01 00 00",["mnemonic"]="mov",["operands"]="esi, dword ptr [rax + r8 + 0x144]"},{["rva"]=43043,["bytes"]="89 72 20",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x20], esi"},{["rva"]=43046,["bytes"]="42 8B BC 00 48 01 00 00",["mnemonic"]="mov",["operands"]="edi, dword ptr [rax + r8 + 0x148]"},{["rva"]=43054,["bytes"]="89 7A 24",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x24], edi"},{["rva"]=43057,["bytes"]="42 8B 9C 00 4C 01 00 00",["mnemonic"]="mov",["operands"]="ebx, dword ptr [rax + r8 + 0x14c]"},{["rva"]=43065,["bytes"]="89 5A 28",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x28], ebx"},{["rva"]=43068,["bytes"]="46 8B 9C 00 50 01 00 00",["mnemonic"]="mov",["operands"]="r11d, dword ptr [rax + r8 + 0x150]"},{["rva"]=43076,["bytes"]="44 89 5A 2C",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x2c], r11d"},{["rva"]=43080,["bytes"]="46 8B 94 00 54 01 00 00",["mnemonic"]="mov",["operands"]="r10d, dword ptr [rax + r8 + 0x154]"},{["rva"]=43088,["bytes"]="44 89 52 30",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x30], r10d"},{["rva"]=43092,["bytes"]="46 8B 8C 00 58 01 00 00",["mnemonic"]="mov",["operands"]="r9d, dword ptr [rax + r8 + 0x158]"},{["rva"]=43100,["bytes"]="44 89 4A 34",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x34], r9d"},{["rva"]=43104,["bytes"]="46 8B 84 00 5C 01 00 00",["mnemonic"]="mov",["operands"]="r8d, dword ptr [rax + r8 + 0x15c]"},{["rva"]=43112,["bytes"]="44 89 42 38",["mnemonic"]="mov",["operands"]="dword ptr [rdx + 0x38], r8d"},{["rva"]=43116,["bytes"]="42 8B 94 28 60 01 00 00",["mnemonic"]="mov",["operands"]="edx, dword ptr [rax + r13 + 0x160]"},{["rva"]=43124,["bytes"]="89 51 3C",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x3c], edx"},{["rva"]=43127,["bytes"]="42 8B 8C 28 64 01 00 00",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rax + r13 + 0x164]"},{["rva"]=43135,["bytes"]="4C 8B 6C 24 78",["mnemonic"]="mov",["operands"]="r13, qword ptr [rsp + 0x78]"},{["rva"]=43140,["bytes"]="48 C7 44 24 10 05 00 00 00",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x10], 5"},{["rva"]=43149,["bytes"]="41 89 4D 40",["mnemonic"]="mov",["operands"]="dword ptr [r13 + 0x40], ecx"},{["rva"]=43153,["bytes"]="4C 8B 2D B8 A0 48 01",["mnemonic"]="mov",["operands"]="r13, qword ptr [rip + 0x148a0b8]"},{["rva"]=43160,["bytes"]="42 8B 84 28 68 01 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + r13 + 0x168]"},{["rva"]=43168,["bytes"]="4C 8B 6C 24 78",["mnemonic"]="mov",["operands"]="r13, qword ptr [rsp + 0x78]"},{["rva"]=43173,["bytes"]="41 89 45 44",["mnemonic"]="mov",["operands"]="dword ptr [r13 + 0x44], eax"},{["rva"]=43177,["bytes"]="03 C1",["mnemonic"]="add",["operands"]="eax, ecx"},{["rva"]=43179,["bytes"]="03 C2",["mnemonic"]="add",["operands"]="eax, edx"},{["rva"]=43181,["bytes"]="48 63 54 24 70",["mnemonic"]="movsxd",["operands"]="rdx, dword ptr [rsp + 0x70]"},{["rva"]=43186,["bytes"]="41 03 C0",["mnemonic"]="add",["operands"]="eax, r8d"},{["rva"]=43189,["bytes"]="41 03 C1",["mnemonic"]="add",["operands"]="eax, r9d"},{["rva"]=43192,["bytes"]="41 03 C2",["mnemonic"]="add",["operands"]="eax, r10d"},{["rva"]=43195,["bytes"]="41 03 C3",["mnemonic"]="add",["operands"]="eax, r11d"},{["rva"]=43198,["bytes"]="03 C3",["mnemonic"]="add",["operands"]="eax, ebx"},{["rva"]=43200,["bytes"]="03 C7",["mnemonic"]="add",["operands"]="eax, edi"},{["rva"]=43202,["bytes"]="03 C6",["mnemonic"]="add",["operands"]="eax, esi"},{["rva"]=43204,["bytes"]="03 C5",["mnemonic"]="add",["operands"]="eax, ebp"},{["rva"]=43206,["bytes"]="41 03 C6",["mnemonic"]="add",["operands"]="eax, r14d"},{["rva"]=43209,["bytes"]="41 03 C7",["mnemonic"]="add",["operands"]="eax, r15d"},{["rva"]=43212,["bytes"]="41 03 C4",["mnemonic"]="add",["operands"]="eax, r12d"},{["rva"]=43215,["bytes"]="03 84 24 80 00 00 00",["mnemonic"]="add",["operands"]="eax, dword ptr [rsp + 0x80]"},{["rva"]=43222,["bytes"]="03 84 24 88 00 00 00",["mnemonic"]="add",["operands"]="eax, dword ptr [rsp + 0x88]"},{["rva"]=43229,["bytes"]="03 04 24",["mnemonic"]="add",["operands"]="eax, dword ptr [rsp]"},{["rva"]=43232,["bytes"]="89 84 24 80 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rsp + 0x80], eax"},{["rva"]=43239,["bytes"]="49 8B C5",["mnemonic"]="mov",["operands"]="rax, r13"},{["rva"]=43242,["bytes"]="48 8D 48 54",["mnemonic"]="lea",["operands"]="rcx, [rax + 0x54]"},{["rva"]=43246,["bytes"]="C7 40 48 4B 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rax + 0x48], 0x4b"},{["rva"]=43253,["bytes"]="48 69 C2 96 00 00 00",["mnemonic"]="imul",["operands"]="rax, rdx, 0x96"},{["rva"]=43260,["bytes"]="48 8B 15 4D A0 48 01",["mnemonic"]="mov",["operands"]="rdx, qword ptr [rip + 0x148a04d]"},{["rva"]=43267,["bytes"]="48 81 C2 B2 01 00 00",["mnemonic"]="add",["operands"]="rdx, 0x1b2"},{["rva"]=43274,["bytes"]="48 89 0C 24",["mnemonic"]="mov",["operands"]="qword ptr [rsp], rcx"},{["rva"]=43278,["bytes"]="48 03 C2",["mnemonic"]="add",["operands"]="rax, rdx"},{["rva"]=43281,["bytes"]="48 89 44 24 08",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 8], rax"},{["rva"]=43286,["bytes"]="66 66 0F 1F 84 00 00 00 00 00",["mnemonic"]="nop",["operands"]="word ptr [rax + rax]"},{["rva"]=43296,["bytes"]="44 0F B7 68 FE",["mnemonic"]="movzx",["operands"]="r13d, word ptr [rax - 2]"},{["rva"]=43301,["bytes"]="44 89 69 F8",["mnemonic"]="mov",["operands"]="dword ptr [rcx - 8], r13d"},{["rva"]=43305,["bytes"]="0F B7 18",["mnemonic"]="movzx",["operands"]="ebx, word ptr [rax]"},{["rva"]=43308,["bytes"]="89 59 FC",["mnemonic"]="mov",["operands"]="dword ptr [rcx - 4], ebx"},{["rva"]=43311,["bytes"]="44 0F B7 60 02",["mnemonic"]="movzx",["operands"]="r12d, word ptr [rax + 2]"},{["rva"]=43316,["bytes"]="44 89 21",["mnemonic"]="mov",["operands"]="dword ptr [rcx], r12d"},{["rva"]=43319,["bytes"]="44 0F B7 78 04",["mnemonic"]="movzx",["operands"]="r15d, word ptr [rax + 4]"},{["rva"]=43324,["bytes"]="44 89 79 04",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 4], r15d"},{["rva"]=43328,["bytes"]="44 0F B7 70 06",["mnemonic"]="movzx",["operands"]="r14d, word ptr [rax + 6]"},{["rva"]=43333,["bytes"]="44 89 71 08",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 8], r14d"},{["rva"]=43337,["bytes"]="0F B7 68 08",["mnemonic"]="movzx",["operands"]="ebp, word ptr [rax + 8]"},{["rva"]=43341,["bytes"]="89 69 0C",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0xc], ebp"},{["rva"]=43344,["bytes"]="0F B7 70 0A",["mnemonic"]="movzx",["operands"]="esi, word ptr [rax + 0xa]"},{["rva"]=43348,["bytes"]="89 71 10",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x10], esi"},{["rva"]=43351,["bytes"]="0F B7 78 0C",["mnemonic"]="movzx",["operands"]="edi, word ptr [rax + 0xc]"},{["rva"]=43355,["bytes"]="89 79 14",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x14], edi"},{["rva"]=43358,["bytes"]="44 0F B7 58 0E",["mnemonic"]="movzx",["operands"]="r11d, word ptr [rax + 0xe]"},{["rva"]=43363,["bytes"]="44 89 59 18",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x18], r11d"},{["rva"]=43367,["bytes"]="44 0F B7 50 10",["mnemonic"]="movzx",["operands"]="r10d, word ptr [rax + 0x10]"},{["rva"]=43372,["bytes"]="44 89 51 1C",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x1c], r10d"},{["rva"]=43376,["bytes"]="44 0F B7 48 12",["mnemonic"]="movzx",["operands"]="r9d, word ptr [rax + 0x12]"},{["rva"]=43381,["bytes"]="44 89 49 20",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x20], r9d"},{["rva"]=43385,["bytes"]="44 0F B7 40 14",["mnemonic"]="movzx",["operands"]="r8d, word ptr [rax + 0x14]"},{["rva"]=43390,["bytes"]="44 89 41 24",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x24], r8d"},{["rva"]=43394,["bytes"]="0F B7 50 16",["mnemonic"]="movzx",["operands"]="edx, word ptr [rax + 0x16]"},{["rva"]=43398,["bytes"]="89 51 28",["mnemonic"]="mov",["operands"]="dword ptr [rcx + 0x28], edx"},{["rva"]=43401,["bytes"]="0F B7 48 18",["mnemonic"]="movzx",["operands"]="ecx, word ptr [rax + 0x18]"},{["rva"]=43405,["bytes"]="48 8B 04 24",["mnemonic"]="mov",["operands"]="rax, qword ptr [rsp]"},{["rva"]=43409,["bytes"]="44 89 AC 24 88 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rsp + 0x88], r13d"},{["rva"]=43417,["bytes"]="4C 8B 2C 24",["mnemonic"]="mov",["operands"]="r13, qword ptr [rsp]"},{["rva"]=43421,["bytes"]="89 48 2C",["mnemonic"]="mov",["operands"]="dword ptr [rax + 0x2c], ecx"},{["rva"]=43424,["bytes"]="48 8B 44 24 08",["mnemonic"]="mov",["operands"]="rax, qword ptr [rsp + 8]"},{["rva"]=43429,["bytes"]="0F B7 40 1A",["mnemonic"]="movzx",["operands"]="eax, word ptr [rax + 0x1a]"},{["rva"]=43433,["bytes"]="41 89 45 30",["mnemonic"]="mov",["operands"]="dword ptr [r13 + 0x30], eax"},{["rva"]=43437,["bytes"]="03 C3",["mnemonic"]="add",["operands"]="eax, ebx"},{["rva"]=43439,["bytes"]="03 C1",["mnemonic"]="add",["operands"]="eax, ecx"},{["rva"]=43441,["bytes"]="49 8B CD",["mnemonic"]="mov",["operands"]="rcx, r13"},{["rva"]=43444,["bytes"]="03 C2",["mnemonic"]="add",["operands"]="eax, edx"},{["rva"]=43446,["bytes"]="48 83 C1 3C",["mnemonic"]="add",["operands"]="rcx, 0x3c"},{["rva"]=43450,["bytes"]="8B 94 24 80 00 00 00",["mnemonic"]="mov",["operands"]="edx, dword ptr [rsp + 0x80]"},{["rva"]=43457,["bytes"]="41 03 C0",["mnemonic"]="add",["operands"]="eax, r8d"},{["rva"]=43460,["bytes"]="4C 8B 44 24 10",["mnemonic"]="mov",["operands"]="r8, qword ptr [rsp + 0x10]"},{["rva"]=43465,["bytes"]="41 03 C1",["mnemonic"]="add",["operands"]="eax, r9d"},{["rva"]=43468,["bytes"]="41 03 C2",["mnemonic"]="add",["operands"]="eax, r10d"},{["rva"]=43471,["bytes"]="48 89 0C 24",["mnemonic"]="mov",["operands"]="qword ptr [rsp], rcx"},{["rva"]=43475,["bytes"]="41 03 C3",["mnemonic"]="add",["operands"]="eax, r11d"},{["rva"]=43478,["bytes"]="03 C7",["mnemonic"]="add",["operands"]="eax, edi"},{["rva"]=43480,["bytes"]="03 C6",["mnemonic"]="add",["operands"]="eax, esi"},{["rva"]=43482,["bytes"]="03 C5",["mnemonic"]="add",["operands"]="eax, ebp"},{["rva"]=43484,["bytes"]="41 03 C6",["mnemonic"]="add",["operands"]="eax, r14d"},{["rva"]=43487,["bytes"]="41 03 C7",["mnemonic"]="add",["operands"]="eax, r15d"},{["rva"]=43490,["bytes"]="41 03 C4",["mnemonic"]="add",["operands"]="eax, r12d"},{["rva"]=43493,["bytes"]="03 84 24 88 00 00 00",["mnemonic"]="add",["operands"]="eax, dword ptr [rsp + 0x88]"},{["rva"]=43500,["bytes"]="03 D0",["mnemonic"]="add",["operands"]="edx, eax"},{["rva"]=43502,["bytes"]="48 8B 44 24 08",["mnemonic"]="mov",["operands"]="rax, qword ptr [rsp + 8]"},{["rva"]=43507,["bytes"]="48 83 C0 1E",["mnemonic"]="add",["operands"]="rax, 0x1e"},{["rva"]=43511,["bytes"]="89 94 24 80 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [rsp + 0x80], edx"},{["rva"]=43518,["bytes"]="49 83 E8 01",["mnemonic"]="sub",["operands"]="r8, 1"},{["rva"]=43522,["bytes"]="48 89 44 24 08",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 8], rax"},{["rva"]=43527,["bytes"]="4C 89 44 24 10",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x10], r8"},{["rva"]=43532,["bytes"]="0F 85 0E FF FF FF",["mnemonic"]="jne",["operands"]="0xa920"},{["rva"]=43538,["bytes"]="4C 8B 4C 24 78",["mnemonic"]="mov",["operands"]="r9, qword ptr [rsp + 0x78]"},{["rva"]=43543,["bytes"]="48 8B 0D 32 9F 48 01",["mnemonic"]="mov",["operands"]="rcx, qword ptr [rip + 0x1489f32]"},{["rva"]=43550,["bytes"]="4D 8B C1",["mnemonic"]="mov",["operands"]="r8, r9"},{["rva"]=43553,["bytes"]="48 63 44 24 70",["mnemonic"]="movsxd",["operands"]="rax, dword ptr [rsp + 0x70]"},{["rva"]=43558,["bytes"]="4C 8B 7C 24 28",["mnemonic"]="mov",["operands"]="r15, qword ptr [rsp + 0x28]"},{["rva"]=43563,["bytes"]="4C 8B D8",["mnemonic"]="mov",["operands"]="r11, rax"},{["rva"]=43566,["bytes"]="4C 8B 74 24 30",["mnemonic"]="mov",["operands"]="r14, qword ptr [rsp + 0x30]"},{["rva"]=43571,["bytes"]="4C 8B 6C 24 38",["mnemonic"]="mov",["operands"]="r13, qword ptr [rsp + 0x38]"},{["rva"]=43576,["bytes"]="4C 8B 64 24 40",["mnemonic"]="mov",["operands"]="r12, qword ptr [rsp + 0x40]"},{["rva"]=43581,["bytes"]="48 8B 7C 24 48",["mnemonic"]="mov",["operands"]="rdi, qword ptr [rsp + 0x48]"},{["rva"]=43586,["bytes"]="48 8B 74 24 50",["mnemonic"]="mov",["operands"]="rsi, qword ptr [rsp + 0x50]"},{["rva"]=43591,["bytes"]="48 8B 6C 24 58",["mnemonic"]="mov",["operands"]="rbp, qword ptr [rsp + 0x58]"},{["rva"]=43596,["bytes"]="48 8B 5C 24 60",["mnemonic"]="mov",["operands"]="rbx, qword ptr [rsp + 0x60]"},{["rva"]=43601,["bytes"]="41 C7 81 78 01 00 00 01 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [r9 + 0x178], 1"},{["rva"]=43612,["bytes"]="8B 84 81 DC 02 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [rcx + rax*4 + 0x2dc]"},{["rva"]=43619,["bytes"]="03 D0",["mnemonic"]="add",["operands"]="edx, eax"},{["rva"]=43621,["bytes"]="49 C1 E3 06",["mnemonic"]="shl",["operands"]="r11, 6"},{["rva"]=43625,["bytes"]="4C 03 D9",["mnemonic"]="add",["operands"]="r11, rcx"},{["rva"]=43628,["bytes"]="41 89 81 7C 01 00 00",["mnemonic"]="mov",["operands"]="dword ptr [r9 + 0x17c], eax"},{["rva"]=43635,["bytes"]="41 C7 81 80 01 00 00 10 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [r9 + 0x180], 0x10"},{["rva"]=43646,["bytes"]="49 8D 4B 28",["mnemonic"]="lea",["operands"]="rcx, [r11 + 0x28]"},{["rva"]=43650,["bytes"]="4C 8D 51 40",["mnemonic"]="lea",["operands"]="r10, [rcx + 0x40]"},{["rva"]=43654,["bytes"]="4C 2B C1",["mnemonic"]="sub",["operands"]="r8, rcx"},{["rva"]=43657,["bytes"]="0F 1F 80 00 00 00 00",["mnemonic"]="nop",["operands"]="dword ptr [rax]"},{["rva"]=43664,["bytes"]="0F B6 01",["mnemonic"]="movzx",["operands"]="eax, byte ptr [rcx]"},{["rva"]=43667,["bytes"]="41 88 84 08 84 01 00 00",["mnemonic"]="mov",["operands"]="byte ptr [r8 + rcx + 0x184], al"},{["rva"]=43675,["bytes"]="48 FF C1",["mnemonic"]="inc",["operands"]="rcx"},{["rva"]=43678,["bytes"]="49 3B CA",["mnemonic"]="cmp",["operands"]="rcx, r10"},{["rva"]=43681,["bytes"]="75 ED",["mnemonic"]="jne",["operands"]="0xaa90"},{["rva"]=43683,["bytes"]="4D 8D 81 C4 01 00 00",["mnemonic"]="lea",["operands"]="r8, [r9 + 0x1c4]"},{["rva"]=43690,["bytes"]="49 8D 83 A8 00 00 00",["mnemonic"]="lea",["operands"]="rax, [r11 + 0xa8]"},{["rva"]=43697,["bytes"]="41 C7 00 10 00 00 00",["mnemonic"]="mov",["operands"]="dword ptr [r8], 0x10"},{["rva"]=43704,["bytes"]="4C 2B C0",["mnemonic"]="sub",["operands"]="r8, rax"},{["rva"]=43707,["bytes"]="4C 8D 50 40",["mnemonic"]="lea",["operands"]="r10, [rax + 0x40]"},{["rva"]=43711,["bytes"]="90",["mnemonic"]="nop",["operands"]=""},{["rva"]=43712,["bytes"]="0F B6 08",["mnemonic"]="movzx",["operands"]="ecx, byte ptr [rax]"},{["rva"]=43715,["bytes"]="41 88 4C 00 04",["mnemonic"]="mov",["operands"]="byte ptr [r8 + rax + 4], cl"},{["rva"]=43720,["bytes"]="48 FF C0",["mnemonic"]="inc",["operands"]="rax"},{["rva"]=43723,["bytes"]="49 3B C2",["mnemonic"]="cmp",["operands"]="rax, r10"},{["rva"]=43726,["bytes"]="75 F0",["mnemonic"]="jne",["operands"]="0xaac0"},{["rva"]=43728,["bytes"]="85 D2",["mnemonic"]="test",["operands"]="edx, edx"},{["rva"]=43730,["bytes"]="74 09",["mnemonic"]="je",["operands"]="0xaadd"},{["rva"]=43732,["bytes"]="48 8B 05 6D 9E 48 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1489e6d]"},{["rva"]=43739,["bytes"]="33 10",["mnemonic"]="xor",["operands"]="edx, dword ptr [rax]"},{["rva"]=43741,["bytes"]="41 89 91 08 02 00 00",["mnemonic"]="mov",["operands"]="dword ptr [r9 + 0x208], edx"},{["rva"]=43748,["bytes"]="B8 83 00 00 00",["mnemonic"]="mov",["operands"]="eax, 0x83"},{["rva"]=43753,["bytes"]="48 83 C4 68",["mnemonic"]="add",["operands"]="rsp, 0x68"},{["rva"]=43757,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelGetLP"]={["entry_rva"]=15104,["body_rva"]=15104,["signature_rva"]=15104,["entry_signature_hex"]="48 8B 05 41 0E 49 01 83 E1 01 48 69 D1 D4 13 00",["signature_hex"]="48 8B 05 41 0E 49 01 83 E1 01 48 69 D1 D4 13 00 00 48 8B 0D 48 0E 49 01 0F B7 00 33 04 0A C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=15104,["bytes"]="48 8B 05 41 0E 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490e41]"},{["rva"]=15111,["bytes"]="83 E1 01",["mnemonic"]="and",["operands"]="ecx, 1"},{["rva"]=15114,["bytes"]="48 69 D1 D4 13 00 00",["mnemonic"]="imul",["operands"]="rdx, rcx, 0x13d4"},{["rva"]=15121,["bytes"]="48 8B 0D 48 0E 49 01",["mnemonic"]="mov",["operands"]="rcx, qword ptr [rip + 0x1490e48]"},{["rva"]=15128,["bytes"]="0F B7 00",["mnemonic"]="movzx",["operands"]="eax, word ptr [rax]"},{["rva"]=15131,["bytes"]="33 04 0A",["mnemonic"]="xor",["operands"]="eax, dword ptr [rdx + rcx]"},{["rva"]=15134,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_CardRareGetRareByUniqueID"]={["entry_rva"]=23600,["body_rva"]=23600,["signature_rva"]=23600,["entry_signature_hex"]="48 8B 15 81 EC 48 01 48 85 D2 74 08 48 63 C1 48",["signature_hex"]="48 8B 15 81 EC 48 01 48 85 D2 74 08 48 63 C1 48 8B 04 C2 C3 33 C0 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=23600,["bytes"]="48 8B 15 81 EC 48 01",["mnemonic"]="mov",["operands"]="rdx, qword ptr [rip + 0x148ec81]"},{["rva"]=23607,["bytes"]="48 85 D2",["mnemonic"]="test",["operands"]="rdx, rdx"},{["rva"]=23610,["bytes"]="74 08",["mnemonic"]="je",["operands"]="0x5c44"},{["rva"]=23612,["bytes"]="48 63 C1",["mnemonic"]="movsxd",["operands"]="rax, ecx"},{["rva"]=23615,["bytes"]="48 8B 04 C2",["mnemonic"]="mov",["operands"]="rax, qword ptr [rdx + rax*8]"},{["rva"]=23619,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""},{["rva"]=23620,["bytes"]="33 C0",["mnemonic"]="xor",["operands"]="eax, eax"},{["rva"]=23622,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelWhichTurnNow"]={["entry_rva"]=15008,["body_rva"]=15008,["signature_rva"]=15008,["entry_signature_hex"]="48 8B 05 B9 0E 49 01 8B 80 F8 47 00 00 C3 CC CC",["signature_hex"]="48 8B 05 B9 0E 49 01 8B 80 F8 47 00 00 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=15008,["bytes"]="48 8B 05 B9 0E 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490eb9]"},{["rva"]=15015,["bytes"]="8B 80 F8 47 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + 0x47f8]"},{["rva"]=15021,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelGetDuelResult"]={["entry_rva"]=14944,["body_rva"]=14944,["signature_rva"]=14944,["entry_signature_hex"]="48 8B 05 E1 0E 49 01 8B 80 C0 04 00 00 C3 CC CC",["signature_hex"]="48 8B 05 E1 0E 49 01 8B 80 C0 04 00 00 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=14944,["bytes"]="48 8B 05 E1 0E 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490ee1]"},{["rva"]=14951,["bytes"]="8B 80 C0 04 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + 0x4c0]"},{["rva"]=14957,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_CardRareSetRare"]={["entry_rva"]=23584,["body_rva"]=33600,["signature_rva"]=33600,["entry_signature_hex"]="E9 1B 27 00 00 CC CC CC CC CC CC CC CC CC CC CC",["signature_hex"]="48 89 5C 24 10 48 89 6C 24 18 48 89 74 24 20 57 41 54 41 55 41 56 41 57 48 81 EC 80 01 00 00 48 8B 05 9A 9C 48 01 48 33 C4 48 89 84 24 70 01 00 00 48 8B F1 48 89 0D 3D C5 48 01 48 8B C6 4C 89 4C 24 20 49 8B F8 48 8B EA 48 81 C1 00 10 00 00 C6 00 00 48 FF C0 48 3B C1 75 F5 4C 8B 35 BE C5 48 01 45 33 DB 66 66 66 0F 1F 84 00 00 00 00 00 41 8B C3 45 33 D2 83 E0 01 4C 69 C0 D4 13 00 00 4D 03 C6 45 39 50 10 76 3E 4C 8D 4C 24 30 49 8D 90 B6 04 00 00 66 66 66 0F 1F 84 00 00 00 00 00 0F B6 4A 01 41 FF C2 0F B7 02 48 8D 52 04 66 03 C9 4D 8D 49 02 66 83 E0 01 66 03 C8 66 41 89 49 FE 45 3B 50 10 72 D9 41 8B 48 18 45 33 C9 85 C9 74 3B 49 8D 90 86 07 00 00 0F 1F 80 00 00 00 00 0F B6 4A 01 0F B7 02 48 8D 52 04 66 83 E0 01 66 03 C9 66 03 C8 41 8B 40 10 41 03 C1 41 FF C1 66 89 4C 44 30 41 8B 48 18 44 3B C9 72 D3 41 8B 58 10 03 D9 48 8D 4C 24 30 8B D3 E8 D1 99 FF FF 85 DB 7E 65 45 85 DB 75 38 48 8D 54 24 30 44 8B CB 4C 8B C5 0F 1F 40 00 66 0F 1F 84 00 00 00 00 00 0F B7 0A 48 8D 52 02 49 8B 00 4D 8D 40 08 48 89 04 CE 49 83 E9 01 75 E8 41 FF C3 E9 10 FF FF FF 33 C0 4C 63 CB 85 DB 7E 1F 4C 8D 44 24 30 66 90 41 0F B7 10 4D 8D 40 02 48 8B 0C C7 48 FF C0 48 89 0C D6 49 3B C1 7C E8 41 FF C3 41 83 FB 02 0F 8C DB FE FF FF 48 8B 1D 6C C4 48 01 33 ED 4C 8B B4 24 E0 01 00 00 48 81 C3 BC 01 00 00 4C 8B BC 24 D8 01 00 00 4C 8B A4 24 D0 01 00 00 4C 8B 2D 54 C4 48 01 8B CD 85 ED 74 22 83 E9 01 74 18 83 E9 01 74 0E 83 F9 01 0F 85 CB 00 00 00 49 8B FE EB 0F 49 8B FF EB 0A 49 8B FC EB 05 48 8B 7C 24 20 48 85 FF 0F 84 AE 00 00 00 8B C5 45 33 C0 48 69 D0 C4 01 00 00 48 83 C2 0A 49 03 D5 44 39 03 76 24 48 8D 8C 24 D0 00 00 00 66 0F 1F 44 00 00 0F B7 02 48 83 C2 02 66 89 01 48 8D 49 02 41 FF C0 44 3B 03 72 EA 8B 4B 08 45 33 C0 85 C9 74 1F 8B 0B 0F B7 02 48 8D 52 02 41 03 C8 41 FF C0 66 89 84 4C D0 00 00 00 8B 4B 08 44 3B C1 72 E1 44 8B 1B 44 03 D9 48 8D 8C 24 D0 00 00 00 41 8B D3 E8 7B 98 FF FF 33 D2 4D 63 CB 45 85 DB 7E 29 4C 8D 84 24 D0 00 00 00 66 0F 1F 84 00 00 00 00 00 41 0F B7 08 4D 8D 40 02 48 8B 04 D7 48 FF C2 48 89 04 CE 49 3B D1 7C E8 FF C5 48 81 C3 C0 00 00 00 83 FD 04 0F 8C 0A FF FF FF 48 8B 8C 24 70 01 00 00 48 33 CC E8 96 B8 0F 01 4C 8D 9C 24 80 01 00 00 49 8B 5B 38 49 8B 6B 40 49 8B 73 48 49 8B E3 41 5F 41 5E 41 5D 41 5C 5F C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=33600,["bytes"]="48 89 5C 24 10",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x10], rbx"},{["rva"]=33605,["bytes"]="48 89 6C 24 18",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x18], rbp"},{["rva"]=33610,["bytes"]="48 89 74 24 20",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x20], rsi"},{["rva"]=33615,["bytes"]="57",["mnemonic"]="push",["operands"]="rdi"},{["rva"]=33616,["bytes"]="41 54",["mnemonic"]="push",["operands"]="r12"},{["rva"]=33618,["bytes"]="41 55",["mnemonic"]="push",["operands"]="r13"},{["rva"]=33620,["bytes"]="41 56",["mnemonic"]="push",["operands"]="r14"},{["rva"]=33622,["bytes"]="41 57",["mnemonic"]="push",["operands"]="r15"},{["rva"]=33624,["bytes"]="48 81 EC 80 01 00 00",["mnemonic"]="sub",["operands"]="rsp, 0x180"},{["rva"]=33631,["bytes"]="48 8B 05 9A 9C 48 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1489c9a]"},{["rva"]=33638,["bytes"]="48 33 C4",["mnemonic"]="xor",["operands"]="rax, rsp"},{["rva"]=33641,["bytes"]="48 89 84 24 70 01 00 00",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x170], rax"},{["rva"]=33649,["bytes"]="48 8B F1",["mnemonic"]="mov",["operands"]="rsi, rcx"},{["rva"]=33652,["bytes"]="48 89 0D 3D C5 48 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x148c53d], rcx"},{["rva"]=33659,["bytes"]="48 8B C6",["mnemonic"]="mov",["operands"]="rax, rsi"},{["rva"]=33662,["bytes"]="4C 89 4C 24 20",["mnemonic"]="mov",["operands"]="qword ptr [rsp + 0x20], r9"},{["rva"]=33667,["bytes"]="49 8B F8",["mnemonic"]="mov",["operands"]="rdi, r8"},{["rva"]=33670,["bytes"]="48 8B EA",["mnemonic"]="mov",["operands"]="rbp, rdx"},{["rva"]=33673,["bytes"]="48 81 C1 00 10 00 00",["mnemonic"]="add",["operands"]="rcx, 0x1000"},{["rva"]=33680,["bytes"]="C6 00 00",["mnemonic"]="mov",["operands"]="byte ptr [rax], 0"},{["rva"]=33683,["bytes"]="48 FF C0",["mnemonic"]="inc",["operands"]="rax"},{["rva"]=33686,["bytes"]="48 3B C1",["mnemonic"]="cmp",["operands"]="rax, rcx"},{["rva"]=33689,["bytes"]="75 F5",["mnemonic"]="jne",["operands"]="0x8390"},{["rva"]=33691,["bytes"]="4C 8B 35 BE C5 48 01",["mnemonic"]="mov",["operands"]="r14, qword ptr [rip + 0x148c5be]"},{["rva"]=33698,["bytes"]="45 33 DB",["mnemonic"]="xor",["operands"]="r11d, r11d"},{["rva"]=33701,["bytes"]="66 66 66 0F 1F 84 00 00 00 00 00",["mnemonic"]="nop",["operands"]="word ptr [rax + rax]"},{["rva"]=33712,["bytes"]="41 8B C3",["mnemonic"]="mov",["operands"]="eax, r11d"},{["rva"]=33715,["bytes"]="45 33 D2",["mnemonic"]="xor",["operands"]="r10d, r10d"},{["rva"]=33718,["bytes"]="83 E0 01",["mnemonic"]="and",["operands"]="eax, 1"},{["rva"]=33721,["bytes"]="4C 69 C0 D4 13 00 00",["mnemonic"]="imul",["operands"]="r8, rax, 0x13d4"},{["rva"]=33728,["bytes"]="4D 03 C6",["mnemonic"]="add",["operands"]="r8, r14"},{["rva"]=33731,["bytes"]="45 39 50 10",["mnemonic"]="cmp",["operands"]="dword ptr [r8 + 0x10], r10d"},{["rva"]=33735,["bytes"]="76 3E",["mnemonic"]="jbe",["operands"]="0x8407"},{["rva"]=33737,["bytes"]="4C 8D 4C 24 30",["mnemonic"]="lea",["operands"]="r9, [rsp + 0x30]"},{["rva"]=33742,["bytes"]="49 8D 90 B6 04 00 00",["mnemonic"]="lea",["operands"]="rdx, [r8 + 0x4b6]"},{["rva"]=33749,["bytes"]="66 66 66 0F 1F 84 00 00 00 00 00",["mnemonic"]="nop",["operands"]="word ptr [rax + rax]"},{["rva"]=33760,["bytes"]="0F B6 4A 01",["mnemonic"]="movzx",["operands"]="ecx, byte ptr [rdx + 1]"},{["rva"]=33764,["bytes"]="41 FF C2",["mnemonic"]="inc",["operands"]="r10d"},{["rva"]=33767,["bytes"]="0F B7 02",["mnemonic"]="movzx",["operands"]="eax, word ptr [rdx]"},{["rva"]=33770,["bytes"]="48 8D 52 04",["mnemonic"]="lea",["operands"]="rdx, [rdx + 4]"},{["rva"]=33774,["bytes"]="66 03 C9",["mnemonic"]="add",["operands"]="cx, cx"},{["rva"]=33777,["bytes"]="4D 8D 49 02",["mnemonic"]="lea",["operands"]="r9, [r9 + 2]"},{["rva"]=33781,["bytes"]="66 83 E0 01",["mnemonic"]="and",["operands"]="ax, 1"},{["rva"]=33785,["bytes"]="66 03 C8",["mnemonic"]="add",["operands"]="cx, ax"},{["rva"]=33788,["bytes"]="66 41 89 49 FE",["mnemonic"]="mov",["operands"]="word ptr [r9 - 2], cx"},{["rva"]=33793,["bytes"]="45 3B 50 10",["mnemonic"]="cmp",["operands"]="r10d, dword ptr [r8 + 0x10]"},{["rva"]=33797,["bytes"]="72 D9",["mnemonic"]="jb",["operands"]="0x83e0"},{["rva"]=33799,["bytes"]="41 8B 48 18",["mnemonic"]="mov",["operands"]="ecx, dword ptr [r8 + 0x18]"},{["rva"]=33803,["bytes"]="45 33 C9",["mnemonic"]="xor",["operands"]="r9d, r9d"},{["rva"]=33806,["bytes"]="85 C9",["mnemonic"]="test",["operands"]="ecx, ecx"},{["rva"]=33808,["bytes"]="74 3B",["mnemonic"]="je",["operands"]="0x844d"},{["rva"]=33810,["bytes"]="49 8D 90 86 07 00 00",["mnemonic"]="lea",["operands"]="rdx, [r8 + 0x786]"},{["rva"]=33817,["bytes"]="0F 1F 80 00 00 00 00",["mnemonic"]="nop",["operands"]="dword ptr [rax]"},{["rva"]=33824,["bytes"]="0F B6 4A 01",["mnemonic"]="movzx",["operands"]="ecx, byte ptr [rdx + 1]"},{["rva"]=33828,["bytes"]="0F B7 02",["mnemonic"]="movzx",["operands"]="eax, word ptr [rdx]"},{["rva"]=33831,["bytes"]="48 8D 52 04",["mnemonic"]="lea",["operands"]="rdx, [rdx + 4]"},{["rva"]=33835,["bytes"]="66 83 E0 01",["mnemonic"]="and",["operands"]="ax, 1"},{["rva"]=33839,["bytes"]="66 03 C9",["mnemonic"]="add",["operands"]="cx, cx"},{["rva"]=33842,["bytes"]="66 03 C8",["mnemonic"]="add",["operands"]="cx, ax"},{["rva"]=33845,["bytes"]="41 8B 40 10",["mnemonic"]="mov",["operands"]="eax, dword ptr [r8 + 0x10]"},{["rva"]=33849,["bytes"]="41 03 C1",["mnemonic"]="add",["operands"]="eax, r9d"},{["rva"]=33852,["bytes"]="41 FF C1",["mnemonic"]="inc",["operands"]="r9d"},{["rva"]=33855,["bytes"]="66 89 4C 44 30",["mnemonic"]="mov",["operands"]="word ptr [rsp + rax*2 + 0x30], cx"},{["rva"]=33860,["bytes"]="41 8B 48 18",["mnemonic"]="mov",["operands"]="ecx, dword ptr [r8 + 0x18]"},{["rva"]=33864,["bytes"]="44 3B C9",["mnemonic"]="cmp",["operands"]="r9d, ecx"},{["rva"]=33867,["bytes"]="72 D3",["mnemonic"]="jb",["operands"]="0x8420"},{["rva"]=33869,["bytes"]="41 8B 58 10",["mnemonic"]="mov",["operands"]="ebx, dword ptr [r8 + 0x10]"},{["rva"]=33873,["bytes"]="03 D9",["mnemonic"]="add",["operands"]="ebx, ecx"},{["rva"]=33875,["bytes"]="48 8D 4C 24 30",["mnemonic"]="lea",["operands"]="rcx, [rsp + 0x30]"},{["rva"]=33880,["bytes"]="8B D3",["mnemonic"]="mov",["operands"]="edx, ebx"},{["rva"]=33882,["bytes"]="E8 D1 99 FF FF",["mnemonic"]="call",["operands"]="0x1e30"},{["rva"]=33887,["bytes"]="85 DB",["mnemonic"]="test",["operands"]="ebx, ebx"},{["rva"]=33889,["bytes"]="7E 65",["mnemonic"]="jle",["operands"]="0x84c8"},{["rva"]=33891,["bytes"]="45 85 DB",["mnemonic"]="test",["operands"]="r11d, r11d"},{["rva"]=33894,["bytes"]="75 38",["mnemonic"]="jne",["operands"]="0x84a0"},{["rva"]=33896,["bytes"]="48 8D 54 24 30",["mnemonic"]="lea",["operands"]="rdx, [rsp + 0x30]"},{["rva"]=33901,["bytes"]="44 8B CB",["mnemonic"]="mov",["operands"]="r9d, ebx"},{["rva"]=33904,["bytes"]="4C 8B C5",["mnemonic"]="mov",["operands"]="r8, rbp"},{["rva"]=33907,["bytes"]="0F 1F 40 00",["mnemonic"]="nop",["operands"]="dword ptr [rax]"},{["rva"]=33911,["bytes"]="66 0F 1F 84 00 00 00 00 00",["mnemonic"]="nop",["operands"]="word ptr [rax + rax]"},{["rva"]=33920,["bytes"]="0F B7 0A",["mnemonic"]="movzx",["operands"]="ecx, word ptr [rdx]"},{["rva"]=33923,["bytes"]="48 8D 52 02",["mnemonic"]="lea",["operands"]="rdx, [rdx + 2]"},{["rva"]=33927,["bytes"]="49 8B 00",["mnemonic"]="mov",["operands"]="rax, qword ptr [r8]"},{["rva"]=33930,["bytes"]="4D 8D 40 08",["mnemonic"]="lea",["operands"]="r8, [r8 + 8]"},{["rva"]=33934,["bytes"]="48 89 04 CE",["mnemonic"]="mov",["operands"]="qword ptr [rsi + rcx*8], rax"},{["rva"]=33938,["bytes"]="49 83 E9 01",["mnemonic"]="sub",["operands"]="r9, 1"},{["rva"]=33942,["bytes"]="75 E8",["mnemonic"]="jne",["operands"]="0x8480"},{["rva"]=33944,["bytes"]="41 FF C3",["mnemonic"]="inc",["operands"]="r11d"},{["rva"]=33947,["bytes"]="E9 10 FF FF FF",["mnemonic"]="jmp",["operands"]="0x83b0"},{["rva"]=33952,["bytes"]="33 C0",["mnemonic"]="xor",["operands"]="eax, eax"},{["rva"]=33954,["bytes"]="4C 63 CB",["mnemonic"]="movsxd",["operands"]="r9, ebx"},{["rva"]=33957,["bytes"]="85 DB",["mnemonic"]="test",["operands"]="ebx, ebx"},{["rva"]=33959,["bytes"]="7E 1F",["mnemonic"]="jle",["operands"]="0x84c8"},{["rva"]=33961,["bytes"]="4C 8D 44 24 30",["mnemonic"]="lea",["operands"]="r8, [rsp + 0x30]"},{["rva"]=33966,["bytes"]="66 90",["mnemonic"]="nop",["operands"]=""},{["rva"]=33968,["bytes"]="41 0F B7 10",["mnemonic"]="movzx",["operands"]="edx, word ptr [r8]"},{["rva"]=33972,["bytes"]="4D 8D 40 02",["mnemonic"]="lea",["operands"]="r8, [r8 + 2]"},{["rva"]=33976,["bytes"]="48 8B 0C C7",["mnemonic"]="mov",["operands"]="rcx, qword ptr [rdi + rax*8]"},{["rva"]=33980,["bytes"]="48 FF C0",["mnemonic"]="inc",["operands"]="rax"},{["rva"]=33983,["bytes"]="48 89 0C D6",["mnemonic"]="mov",["operands"]="qword ptr [rsi + rdx*8], rcx"},{["rva"]=33987,["bytes"]="49 3B C1",["mnemonic"]="cmp",["operands"]="rax, r9"},{["rva"]=33990,["bytes"]="7C E8",["mnemonic"]="jl",["operands"]="0x84b0"},{["rva"]=33992,["bytes"]="41 FF C3",["mnemonic"]="inc",["operands"]="r11d"},{["rva"]=33995,["bytes"]="41 83 FB 02",["mnemonic"]="cmp",["operands"]="r11d, 2"},{["rva"]=33999,["bytes"]="0F 8C DB FE FF FF",["mnemonic"]="jl",["operands"]="0x83b0"},{["rva"]=34005,["bytes"]="48 8B 1D 6C C4 48 01",["mnemonic"]="mov",["operands"]="rbx, qword ptr [rip + 0x148c46c]"},{["rva"]=34012,["bytes"]="33 ED",["mnemonic"]="xor",["operands"]="ebp, ebp"},{["rva"]=34014,["bytes"]="4C 8B B4 24 E0 01 00 00",["mnemonic"]="mov",["operands"]="r14, qword ptr [rsp + 0x1e0]"},{["rva"]=34022,["bytes"]="48 81 C3 BC 01 00 00",["mnemonic"]="add",["operands"]="rbx, 0x1bc"},{["rva"]=34029,["bytes"]="4C 8B BC 24 D8 01 00 00",["mnemonic"]="mov",["operands"]="r15, qword ptr [rsp + 0x1d8]"},{["rva"]=34037,["bytes"]="4C 8B A4 24 D0 01 00 00",["mnemonic"]="mov",["operands"]="r12, qword ptr [rsp + 0x1d0]"},{["rva"]=34045,["bytes"]="4C 8B 2D 54 C4 48 01",["mnemonic"]="mov",["operands"]="r13, qword ptr [rip + 0x148c454]"},{["rva"]=34052,["bytes"]="8B CD",["mnemonic"]="mov",["operands"]="ecx, ebp"},{["rva"]=34054,["bytes"]="85 ED",["mnemonic"]="test",["operands"]="ebp, ebp"},{["rva"]=34056,["bytes"]="74 22",["mnemonic"]="je",["operands"]="0x852c"},{["rva"]=34058,["bytes"]="83 E9 01",["mnemonic"]="sub",["operands"]="ecx, 1"},{["rva"]=34061,["bytes"]="74 18",["mnemonic"]="je",["operands"]="0x8527"},{["rva"]=34063,["bytes"]="83 E9 01",["mnemonic"]="sub",["operands"]="ecx, 1"},{["rva"]=34066,["bytes"]="74 0E",["mnemonic"]="je",["operands"]="0x8522"},{["rva"]=34068,["bytes"]="83 F9 01",["mnemonic"]="cmp",["operands"]="ecx, 1"},{["rva"]=34071,["bytes"]="0F 85 CB 00 00 00",["mnemonic"]="jne",["operands"]="0x85e8"},{["rva"]=34077,["bytes"]="49 8B FE",["mnemonic"]="mov",["operands"]="rdi, r14"},{["rva"]=34080,["bytes"]="EB 0F",["mnemonic"]="jmp",["operands"]="0x8531"},{["rva"]=34082,["bytes"]="49 8B FF",["mnemonic"]="mov",["operands"]="rdi, r15"},{["rva"]=34085,["bytes"]="EB 0A",["mnemonic"]="jmp",["operands"]="0x8531"},{["rva"]=34087,["bytes"]="49 8B FC",["mnemonic"]="mov",["operands"]="rdi, r12"},{["rva"]=34090,["bytes"]="EB 05",["mnemonic"]="jmp",["operands"]="0x8531"},{["rva"]=34092,["bytes"]="48 8B 7C 24 20",["mnemonic"]="mov",["operands"]="rdi, qword ptr [rsp + 0x20]"},{["rva"]=34097,["bytes"]="48 85 FF",["mnemonic"]="test",["operands"]="rdi, rdi"},{["rva"]=34100,["bytes"]="0F 84 AE 00 00 00",["mnemonic"]="je",["operands"]="0x85e8"},{["rva"]=34106,["bytes"]="8B C5",["mnemonic"]="mov",["operands"]="eax, ebp"},{["rva"]=34108,["bytes"]="45 33 C0",["mnemonic"]="xor",["operands"]="r8d, r8d"},{["rva"]=34111,["bytes"]="48 69 D0 C4 01 00 00",["mnemonic"]="imul",["operands"]="rdx, rax, 0x1c4"},{["rva"]=34118,["bytes"]="48 83 C2 0A",["mnemonic"]="add",["operands"]="rdx, 0xa"},{["rva"]=34122,["bytes"]="49 03 D5",["mnemonic"]="add",["operands"]="rdx, r13"},{["rva"]=34125,["bytes"]="44 39 03",["mnemonic"]="cmp",["operands"]="dword ptr [rbx], r8d"},{["rva"]=34128,["bytes"]="76 24",["mnemonic"]="jbe",["operands"]="0x8576"},{["rva"]=34130,["bytes"]="48 8D 8C 24 D0 00 00 00",["mnemonic"]="lea",["operands"]="rcx, [rsp + 0xd0]"},{["rva"]=34138,["bytes"]="66 0F 1F 44 00 00",["mnemonic"]="nop",["operands"]="word ptr [rax + rax]"},{["rva"]=34144,["bytes"]="0F B7 02",["mnemonic"]="movzx",["operands"]="eax, word ptr [rdx]"},{["rva"]=34147,["bytes"]="48 83 C2 02",["mnemonic"]="add",["operands"]="rdx, 2"},{["rva"]=34151,["bytes"]="66 89 01",["mnemonic"]="mov",["operands"]="word ptr [rcx], ax"},{["rva"]=34154,["bytes"]="48 8D 49 02",["mnemonic"]="lea",["operands"]="rcx, [rcx + 2]"},{["rva"]=34158,["bytes"]="41 FF C0",["mnemonic"]="inc",["operands"]="r8d"},{["rva"]=34161,["bytes"]="44 3B 03",["mnemonic"]="cmp",["operands"]="r8d, dword ptr [rbx]"},{["rva"]=34164,["bytes"]="72 EA",["mnemonic"]="jb",["operands"]="0x8560"},{["rva"]=34166,["bytes"]="8B 4B 08",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rbx + 8]"},{["rva"]=34169,["bytes"]="45 33 C0",["mnemonic"]="xor",["operands"]="r8d, r8d"},{["rva"]=34172,["bytes"]="85 C9",["mnemonic"]="test",["operands"]="ecx, ecx"},{["rva"]=34174,["bytes"]="74 1F",["mnemonic"]="je",["operands"]="0x859f"},{["rva"]=34176,["bytes"]="8B 0B",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rbx]"},{["rva"]=34178,["bytes"]="0F B7 02",["mnemonic"]="movzx",["operands"]="eax, word ptr [rdx]"},{["rva"]=34181,["bytes"]="48 8D 52 02",["mnemonic"]="lea",["operands"]="rdx, [rdx + 2]"},{["rva"]=34185,["bytes"]="41 03 C8",["mnemonic"]="add",["operands"]="ecx, r8d"},{["rva"]=34188,["bytes"]="41 FF C0",["mnemonic"]="inc",["operands"]="r8d"},{["rva"]=34191,["bytes"]="66 89 84 4C D0 00 00 00",["mnemonic"]="mov",["operands"]="word ptr [rsp + rcx*2 + 0xd0], ax"},{["rva"]=34199,["bytes"]="8B 4B 08",["mnemonic"]="mov",["operands"]="ecx, dword ptr [rbx + 8]"},{["rva"]=34202,["bytes"]="44 3B C1",["mnemonic"]="cmp",["operands"]="r8d, ecx"},{["rva"]=34205,["bytes"]="72 E1",["mnemonic"]="jb",["operands"]="0x8580"},{["rva"]=34207,["bytes"]="44 8B 1B",["mnemonic"]="mov",["operands"]="r11d, dword ptr [rbx]"},{["rva"]=34210,["bytes"]="44 03 D9",["mnemonic"]="add",["operands"]="r11d, ecx"},{["rva"]=34213,["bytes"]="48 8D 8C 24 D0 00 00 00",["mnemonic"]="lea",["operands"]="rcx, [rsp + 0xd0]"},{["rva"]=34221,["bytes"]="41 8B D3",["mnemonic"]="mov",["operands"]="edx, r11d"},{["rva"]=34224,["bytes"]="E8 7B 98 FF FF",["mnemonic"]="call",["operands"]="0x1e30"},{["rva"]=34229,["bytes"]="33 D2",["mnemonic"]="xor",["operands"]="edx, edx"},{["rva"]=34231,["bytes"]="4D 63 CB",["mnemonic"]="movsxd",["operands"]="r9, r11d"},{["rva"]=34234,["bytes"]="45 85 DB",["mnemonic"]="test",["operands"]="r11d, r11d"},{["rva"]=34237,["bytes"]="7E 29",["mnemonic"]="jle",["operands"]="0x85e8"},{["rva"]=34239,["bytes"]="4C 8D 84 24 D0 00 00 00",["mnemonic"]="lea",["operands"]="r8, [rsp + 0xd0]"},{["rva"]=34247,["bytes"]="66 0F 1F 84 00 00 00 00 00",["mnemonic"]="nop",["operands"]="word ptr [rax + rax]"},{["rva"]=34256,["bytes"]="41 0F B7 08",["mnemonic"]="movzx",["operands"]="ecx, word ptr [r8]"},{["rva"]=34260,["bytes"]="4D 8D 40 02",["mnemonic"]="lea",["operands"]="r8, [r8 + 2]"},{["rva"]=34264,["bytes"]="48 8B 04 D7",["mnemonic"]="mov",["operands"]="rax, qword ptr [rdi + rdx*8]"},{["rva"]=34268,["bytes"]="48 FF C2",["mnemonic"]="inc",["operands"]="rdx"},{["rva"]=34271,["bytes"]="48 89 04 CE",["mnemonic"]="mov",["operands"]="qword ptr [rsi + rcx*8], rax"},{["rva"]=34275,["bytes"]="49 3B D1",["mnemonic"]="cmp",["operands"]="rdx, r9"},{["rva"]=34278,["bytes"]="7C E8",["mnemonic"]="jl",["operands"]="0x85d0"},{["rva"]=34280,["bytes"]="FF C5",["mnemonic"]="inc",["operands"]="ebp"},{["rva"]=34282,["bytes"]="48 81 C3 C0 00 00 00",["mnemonic"]="add",["operands"]="rbx, 0xc0"},{["rva"]=34289,["bytes"]="83 FD 04",["mnemonic"]="cmp",["operands"]="ebp, 4"},{["rva"]=34292,["bytes"]="0F 8C 0A FF FF FF",["mnemonic"]="jl",["operands"]="0x8504"},{["rva"]=34298,["bytes"]="48 8B 8C 24 70 01 00 00",["mnemonic"]="mov",["operands"]="rcx, qword ptr [rsp + 0x170]"},{["rva"]=34306,["bytes"]="48 33 CC",["mnemonic"]="xor",["operands"]="rcx, rsp"},{["rva"]=34309,["bytes"]="E8 96 B8 0F 01",["mnemonic"]="call",["operands"]="0x1103ea0"},{["rva"]=34314,["bytes"]="4C 8D 9C 24 80 01 00 00",["mnemonic"]="lea",["operands"]="r11, [rsp + 0x180]"},{["rva"]=34322,["bytes"]="49 8B 5B 38",["mnemonic"]="mov",["operands"]="rbx, qword ptr [r11 + 0x38]"},{["rva"]=34326,["bytes"]="49 8B 6B 40",["mnemonic"]="mov",["operands"]="rbp, qword ptr [r11 + 0x40]"},{["rva"]=34330,["bytes"]="49 8B 73 48",["mnemonic"]="mov",["operands"]="rsi, qword ptr [r11 + 0x48]"},{["rva"]=34334,["bytes"]="49 8B E3",["mnemonic"]="mov",["operands"]="rsp, r11"},{["rva"]=34337,["bytes"]="41 5F",["mnemonic"]="pop",["operands"]="r15"},{["rva"]=34339,["bytes"]="41 5E",["mnemonic"]="pop",["operands"]="r14"},{["rva"]=34341,["bytes"]="41 5D",["mnemonic"]="pop",["operands"]="r13"},{["rva"]=34343,["bytes"]="41 5C",["mnemonic"]="pop",["operands"]="r12"},{["rva"]=34345,["bytes"]="5F",["mnemonic"]="pop",["operands"]="rdi"},{["rva"]=34346,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_CardRareSetBuffer"]={["entry_rva"]=23632,["body_rva"]=23632,["signature_rva"]=23632,["entry_signature_hex"]="48 89 0D 61 EC 48 01 C3 CC CC CC CC CC CC CC CC",["signature_hex"]="48 89 0D 61 EC 48 01 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=23632,["bytes"]="48 89 0D 61 EC 48 01",["mnemonic"]="mov",["operands"]="qword ptr [rip + 0x148ec61], rcx"},{["rva"]=23639,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelGetTurnNum"]={["entry_rva"]=15040,["body_rva"]=15040,["signature_rva"]=15040,["entry_signature_hex"]="48 8B 05 99 0E 49 01 8B 80 04 48 00 00 C3 CC CC",["signature_hex"]="48 8B 05 99 0E 49 01 8B 80 04 48 00 00 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=15040,["bytes"]="48 8B 05 99 0E 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490e99]"},{["rva"]=15047,["bytes"]="8B 80 04 48 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + 0x4804]"},{["rva"]=15053,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelGetCurrentPhase"]={["entry_rva"]=15024,["body_rva"]=15024,["signature_rva"]=15024,["entry_signature_hex"]="48 8B 05 A9 0E 49 01 8B 80 0C 48 00 00 C3 CC CC",["signature_hex"]="48 8B 05 A9 0E 49 01 8B 80 0C 48 00 00 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=15024,["bytes"]="48 8B 05 A9 0E 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490ea9]"},{["rva"]=15031,["bytes"]="8B 80 0C 48 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + 0x480c]"},{["rva"]=15037,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelGetDuelFinish"]={["entry_rva"]=14960,["body_rva"]=14960,["signature_rva"]=14960,["entry_signature_hex"]="48 8B 05 D1 0E 49 01 8B 80 C4 04 00 00 C3 CC CC",["signature_hex"]="48 8B 05 D1 0E 49 01 8B 80 C4 04 00 00 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=14960,["bytes"]="48 8B 05 D1 0E 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490ed1]"},{["rva"]=14967,["bytes"]="8B 80 C4 04 00 00",["mnemonic"]="mov",["operands"]="eax, dword ptr [rax + 0x4c4]"},{["rva"]=14973,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_DuelIsMyself"]={["entry_rva"]=14688,["body_rva"]=14688,["signature_rva"]=14688,["entry_signature_hex"]="48 8B 05 E1 0F 49 01 8B 50 04 33 C0 83 E2 01 3B",["signature_hex"]="48 8B 05 E1 0F 49 01 8B 50 04 33 C0 83 E2 01 3B CA 0F 94 C0 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=14688,["bytes"]="48 8B 05 E1 0F 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490fe1]"},{["rva"]=14695,["bytes"]="8B 50 04",["mnemonic"]="mov",["operands"]="edx, dword ptr [rax + 4]"},{["rva"]=14698,["bytes"]="33 C0",["mnemonic"]="xor",["operands"]="eax, eax"},{["rva"]=14700,["bytes"]="83 E2 01",["mnemonic"]="and",["operands"]="edx, 1"},{["rva"]=14703,["bytes"]="3B CA",["mnemonic"]="cmp",["operands"]="ecx, edx"},{["rva"]=14705,["bytes"]="0F 94 C0",["mnemonic"]="sete",["operands"]="al"},{["rva"]=14708,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["DLL_CardRareGetBufferSize"]={["entry_rva"]=23568,["body_rva"]=23568,["signature_rva"]=23568,["entry_signature_hex"]="B8 00 10 00 00 C3 CC CC CC CC CC CC CC CC CC CC",["signature_hex"]="B8 00 10 00 00 C3",["status"]="静态定位完成；字段含义及功能未实测",["instructions"]={{["rva"]=23568,["bytes"]="B8 00 10 00 00",["mnemonic"]="mov",["operands"]="eax, 0x1000"},{["rva"]=23573,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}}},["lp_model"]={["mask_pointer_rva"]=21580104,["lp_pointer_rva"]=21580128,["player_stride"]=5076,["player_index_mask"]=1,["mask_width"]=2,["lp_width"]=4,["encoding"]="xor",["status"]="静态数据流确认；真实决斗尚未验证",["references"]={{["rva"]=15104,["bytes"]="48 8B 05 41 0E 49 01",["mnemonic"]="mov",["operands"]="rax, qword ptr [rip + 0x1490e41]"},{["rva"]=15111,["bytes"]="83 E1 01",["mnemonic"]="and",["operands"]="ecx, 1"},{["rva"]=15114,["bytes"]="48 69 D1 D4 13 00 00",["mnemonic"]="imul",["operands"]="rdx, rcx, 0x13d4"},{["rva"]=15121,["bytes"]="48 8B 0D 48 0E 49 01",["mnemonic"]="mov",["operands"]="rcx, qword ptr [rip + 0x1490e48]"},{["rva"]=15128,["bytes"]="0F B7 00",["mnemonic"]="movzx",["operands"]="eax, word ptr [rax]"},{["rva"]=15131,["bytes"]="33 04 0A",["mnemonic"]="xor",["operands"]="eax, dword ptr [rdx + rcx]"},{["rva"]=15134,["bytes"]="C3",["mnemonic"]="ret",["operands"]=""}}},["fields"]={},["context_model"]={["turn_number"]={["export"]="DLL_DuelGetTurnNum",["pointer_rva"]=21580128,["offset"]=18436,["width"]=4,["status"]="静态数据流确认"},["phase"]={["export"]="DLL_DuelGetCurrentPhase",["pointer_rva"]=21580128,["offset"]=18444,["width"]=4,["status"]="静态数据流确认"},["result"]={["export"]="DLL_DuelGetDuelResult",["pointer_rva"]=21580104,["offset"]=1216,["width"]=4,["status"]="静态数据流确认"},["finish"]={["export"]="DLL_DuelGetDuelFinish",["pointer_rva"]=21580104,["offset"]=1220,["width"]=4,["status"]="静态数据流确认"},["local_player"]={["export"]="DLL_DuelIsMyself",["pointer_rva"]=21580104,["offset"]=4,["width"]=4,["status"]="静态数据流确认",["index_mask"]=1}},["rare_model"]={["pointer_rva"]=21579960,["element_width"]=8,["index_scale"]=8,["capacity_bytes"]=4096,["capacity"]=512,["status"]="静态布局确认；品质修改未实测"},["statistics_layout"]={["dword_offset"]=296,["dword_player_stride"]=68,["dword_count"]=17,["word_offset"]=432,["word_player_stride"]=150,["word_count"]=75,["initial_lp_index"]=8,["bitmaps_offset"]=40,["bitmaps_player_stride"]=64,["bitmaps_second_offset"]=168,["bitmaps_size"]=64},["runtime_validation"]="尚未验证运行时结构地址、评分字段、卡片品质含义或实际结算分数",["profile"]={["dll_sha256"]="c42d35d34ceb543b159c9b8c3d4e9a55243a5898d75a09efc0bf7d73b3cb5b26",["说明"]="最小字段验证配置，尚未完成真实写入与结算验收；不是已验证的9000分模式。",["lp_verified"]=true,["status"]="运行时只读验证完成",["证据"]={".trellis/tasks/10-19-duel-score-trainer/research/current-layout.md",".trellis/tasks/10-19-duel-score-trainer/research/runtime-normal-mid.json",".trellis/tasks/10-19-duel-score-trainer/research/runtime-normal-result.json"},["fields"]={{["name"]="单次最大战斗伤害",["offset"]=348,["width"]=4,["value"]=20000,["player_relative"]=true,["player_stride"]=68,["status"]="运行时只读验证完成"}}}}
+local HASH = (function()
+-- 使用 Lua 5.3 整数位运算计算文件指纹，避免依赖外部程序。
+local mask = 0xffffffff
+local constants = {
+  0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+  0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+  0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+  0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+  0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+  0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+  0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+  0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+}
+
+local function rotate(x, n)
+  return ((x &gt;&gt; n) | (x &lt;&lt; (32 - n))) &amp; mask
+end
+
+local function sha256(text)
+  local length = #text
+  text = text .. '\128' .. string.rep('\0', (55 - length) % 64)
+    .. string.pack('&gt;I8', length * 8)
+  local h = {0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,
+             0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19}
+  for offset = 1, #text, 64 do
+    local w = {}
+    for i = 0, 15 do w[i] = string.unpack('&gt;I4', text, offset + i * 4) end
+    for i = 16, 63 do
+      local x, y = w[i-15], w[i-2]
+      local s0 = rotate(x,7) ~ rotate(x,18) ~ (x &gt;&gt; 3)
+      local s1 = rotate(y,17) ~ rotate(y,19) ~ (y &gt;&gt; 10)
+      w[i] = (w[i-16] + s0 + w[i-7] + s1) &amp; mask
+    end
+    local a,b,c,d,e,f,g,v = table.unpack(h)
+    for i = 0, 63 do
+      local s1 = rotate(e,6) ~ rotate(e,11) ~ rotate(e,25)
+      local choose = (e &amp; f) ~ ((~e) &amp; g)
+      local t1 = (v + s1 + choose + constants[i+1] + w[i]) &amp; mask
+      local s0 = rotate(a,2) ~ rotate(a,13) ~ rotate(a,22)
+      local majority = (a &amp; b) ~ (a &amp; c) ~ (b &amp; c)
+      local t2 = (s0 + majority) &amp; mask
+      v,g,f,e,d,c,b,a = g,f,e,(d+t1)&amp;mask,c,b,a,(t1+t2)&amp;mask
+    end
+    local state = {a,b,c,d,e,f,g,v}
+    for i = 1, 8 do h[i] = (h[i] + state[i]) &amp; mask end
+  end
+  local result = {}
+  for i = 1, 8 do result[i] = string.format('%08x', h[i]) end
+  return table.concat(result)
+end
+
+local function sha256File(path)
+  local file, message = io.open(path, 'rb')
+  if not file then return nil, message end
+  local bytes = file:read('*a')
+  file:close()
+  if not bytes then return nil, '无法读取文件' end
+  return sha256(bytes)
+end
+
+return {digest = sha256, file = sha256File}
+
+end)()
+-- 本脚本只使用外部受检读写；不分配目标代码、不安装函数拦截。
+local Trainer = {connected=false, busy=false, closed=false, logs={}, pending=nil, speed=false}
+local ui = {}
+local updating_ui=false
+local allowed = {['运行时只读验证完成']=true, ['功能实测完成']=true}
+local pause_budget_ms=2000
+
+local function fail(message) error(message, 0) end
+local function integer(value) return type(value)=='number' and math.type(value)=='integer' end
+local function pointer(value) return integer(value) and value&gt;=0x10000 and value&lt;=0x7fffffffffff end
+local function basename(path) return tostring(path):match('([^/\\]+)$') or '' end
+
+local function check_deadline()
+  if Trainer.pause_started and not Trainer.rolling_back then
+    local now=getTickCount()
+    if not integer(now) or now&lt;Trainer.pause_started or now-Trainer.pause_started&gt;pause_budget_ms then
+      fail('线程暂停操作超过两秒预算；已停止提交并准备回滚')
+    end
+  end
+end
+
+local function log(message)
+  message = tostring(message):sub(1, 1000)
+  local line = os.date('%Y-%m-%d %H:%M:%S') .. ' ' .. message
+  table.insert(Trainer.logs, line)
+  while #Trainer.logs&gt;150 do table.remove(Trainer.logs,1) end
+  if ui.memo then pcall(function() ui.memo.Lines.Text=table.concat(Trainer.logs,'\r\n') end) end
+  -- 日志为有界覆盖文件，不保存其他进程、凭据或无关内存内容。
+  pcall(function()
+    local origin = type(TrainerOrigin)=='string' and TrainerOrigin or ''
+    if origin:lower():match('%.exe$') then origin=origin:match('^(.*[/\\])') or '' end
+    if origin~='' and not origin:match('[/\\]$') then origin=origin..'\\' end
+    local file=io.open(origin..'中文验证日志.log','wb')
+    if file then file:write(table.concat(Trainer.logs,'\r\n')); file:close() end
+  end)
+end
+
+local function target_pid()
+  local pid=getProcessIDFromProcessName('dlpc.exe')
+  if not integer(pid) or pid&lt;=0 then fail('未找到 dlpc.exe') end
+  return pid
+end
+
+local function module_for(pid)
+  local selected
+  for _, module in pairs(enumModules(pid) or {}) do
+    if tostring(module.Name):lower()=='duel.dll' then
+      if selected then fail('duel.dll 模块不唯一') end
+      selected=module
+    end
+  end
+  if not selected or not pointer(selected.Address) or selected.Is64Bit~=true
+      or type(selected.PathToFile)~='string' or basename(selected.PathToFile):lower()~='duel.dll' then
+    fail('无法确认 64 位 duel.dll 模块')
+  end
+  return selected
+end
+
+local function identity()
+  check_deadline()
+  if not Trainer.connected or getOpenedProcessID()~=Trainer.pid or target_pid()~=Trainer.pid then
+    Trainer.connected=false
+    fail('目标进程已改变，请重新连接；已禁止写入与倍速复位')
+  end
+  if getOpenedProcessHandle()~=Trainer.process_handle then
+    Trainer.connected=false
+    fail('目标进程连接句柄已改变，请重新连接')
+  end
+  local module=module_for(Trainer.pid)
+  if module.Address~=Trainer.base or module.PathToFile~=Trainer.path then fail('目标模块已改变') end
+end
+
+local function regions()
+  identity()
+  local result=enumMemoryRegions()
+  if type(result)~='table' or next(result)==nil then fail('无法枚举目标内存权限') end
+  return result
+end
+
+local function access(address, size, writable, map)
+  if not pointer(address) or not integer(size) or size&lt;=0 or address+size&lt;=address then
+    fail('内存访问范围无效')
+  end
+  if address+size-1&gt;0x7fffffffffff then fail('内存访问超出用户态地址范围') end
+  local current, finish=address,address+size
+  while current&lt;finish do
+    local selected
+    for _, region in pairs(map) do
+      if integer(region.BaseAddress) and integer(region.RegionSize)
+          and region.RegionSize&gt;0 and region.BaseAddress&lt;=current
+          and current&lt;region.BaseAddress+region.RegionSize then
+        if selected then fail('内存区域发生重叠') end
+        selected=region
+      end
+    end
+    if not selected or selected.State~=0x1000 or not integer(selected.Protect)
+        or (selected.Protect &amp; 0x101)~=0 then fail('内存未提交、不可访问或为保护页') end
+    local protection=selected.Protect &amp; 0xff
+    local readable=protection==2 or protection==4 or protection==8 or protection==0x20
+      or protection==0x40 or protection==0x80
+    local writeable=protection==4 or protection==8 or protection==0x40 or protection==0x80
+    if not readable or (writable and not writeable) then fail('内存区域权限不足') end
+    current=math.min(finish, selected.BaseAddress+selected.RegionSize)
+  end
+end
+
+local function read(address, size, map)
+  identity()
+  access(address,size,false,map)
+  local bytes=readBytes(address,size,true)
+  if type(bytes)~='table' or #bytes~=size then fail('内存读取不完整') end
+  for _,value in ipairs(bytes) do if not integer(value) or value&lt;0 or value&gt;255 then fail('读取字节无效') end end
+  return bytes
+end
+
+local function number(address,width,map)
+  local bytes=read(address,width,map)
+  local value=0
+  for i=width,1,-1 do value=(value&lt;&lt;8)|bytes[i] end
+  return value
+end
+
+local function bytes_for(value,width)
+  local bytes={}
+  for i=1,width do bytes[i]=(value&gt;&gt;((i-1)*8)) &amp; 255 end
+  return bytes
+end
+
+local function same(a,b)
+  if #a~=#b then return false end
+  for i=1,#a do if a[i]~=b[i] then return false end end
+  return true
+end
+
+local function signature(address,hex,map)
+  local expected={}
+  if type(hex)~='string' then fail('缺少原始指令签名') end
+  for byte in hex:gmatch('%S+') do
+    if not byte:match('^%x%x$') then fail('指令签名格式错误') end
+    expected[#expected+1]=tonumber(byte,16)
+  end
+  if #expected==0 or not same(expected,read(address,#expected,map)) then
+    fail('原始指令不符；模块可能被修改，已拒绝写入')
+  end
+end
+
+local function verify_code(map)
+  for _, function_info in pairs(CONFIG.functions) do
+    if function_info.entry_signature_hex then
+      signature(Trainer.base+function_info.entry_rva,function_info.entry_signature_hex,map)
+    elseif function_info.entry_rva and function_info.entry_rva~=function_info.signature_rva then
+      fail('缺少导出跳转入口签名，请重新生成版本清单')
+    end
+    signature(Trainer.base+function_info.signature_rva,function_info.signature_hex,map)
+  end
+  for _, reference in ipairs(CONFIG.root_pointer.references) do
+    signature(Trainer.base+reference.instruction_rva,reference.bytes,map)
+  end
+end
+
+local function snapshot(map)
+  local model=CONFIG.lp_model
+  if type(model)~='table' or model.mask_width~=2 or model.lp_width~=4 or model.encoding~='xor'
+      or not integer(model.player_stride) or model.player_stride&lt;4 then fail('生命值模型不受支持') end
+  local result={root=number(Trainer.base+CONFIG.root_pointer.rva,8,map),
+    mask_pointer=number(Trainer.base+model.mask_pointer_rva,8,map),
+    lp_pointer=number(Trainer.base+model.lp_pointer_rva,8,map)}
+  if not pointer(result.root) or not pointer(result.mask_pointer) or not pointer(result.lp_pointer)
+      or result.root==result.mask_pointer or result.root==result.lp_pointer
+      or result.mask_pointer==result.lp_pointer then fail('决斗结构指针为空、重叠或无效') end
+  result.mask=number(result.mask_pointer,2,map)
+  result.lp={}
+  for player=0,1 do
+    result.lp[player+1]=number(result.lp_pointer+player*model.player_stride,4,map) ~ result.mask
+  end
+  local layout=CONFIG.statistics_layout
+  if type(layout)=='table' and integer(layout.dword_offset) and integer(layout.dword_player_stride)
+      and integer(layout.initial_lp_index) then
+    result.initial_lp_hint={}
+    for player=0,1 do
+      result.initial_lp_hint[player+1]=number(result.root+layout.dword_offset
+        +player*layout.dword_player_stride+layout.initial_lp_index*4,4,map)
+    end
+  end
+  if type(CONFIG.context_model)=='table' then
+    result.context={}
+    result.context_pointers={}
+    for name,definition in pairs(CONFIG.context_model) do
+      if definition.width~=4 or not integer(definition.offset) or definition.offset&lt;0 then
+        fail('决斗上下文模型无效')
+      end
+      local base=number(Trainer.base+definition.pointer_rva,8,map)
+      if not pointer(base) then fail('决斗上下文指针无效') end
+      local value=number(base+definition.offset,definition.width,map)
+      result.context_pointers[name]=base
+      result.context[name]=definition.index_mask and (value &amp; definition.index_mask) or value
+    end
+  end
+  return result
+end
+
+local function stable(before,after)
+  if before.root~=after.root or before.mask_pointer~=after.mask_pointer
+      or before.lp_pointer~=after.lp_pointer or before.mask~=after.mask then return false end
+  if before.context_pointers then
+    for name,value in pairs(before.context_pointers) do
+      if not after.context_pointers or after.context_pointers[name]~=value then return false end
+    end
+    for name,value in pairs(before.context) do
+      if not after.context or after.context[name]~=value then return false end
+    end
+  end
+  return true
+end
+
+-- Win32 线程暂停后端：只归还本工具增加的一次暂停，保留其他工具的计数。
+local api={}
+local function native(name,...)
+  if not api[name] then
+    api[name]=getAddressSafe('kernel32.'..name,true)
+    if not pointer(api[name]) then fail('无法解析本机 Win32 暂停接口') end
+  end
+  return executeCodeLocalEx(api[name],...)
+end
+
+local function thread_ids()
+  identity()
+  local list=createStringlist()
+  if not list then fail('无法建立线程列表') end
+  local ok,result=pcall(function()
+    getThreadlist(list)
+    local ids={}
+    for i=0,list.Count-1 do
+      local text=tostring(list[i])
+      local tid=tonumber(text,16)
+      if not integer(tid) or tid&lt;=0 then fail('线程 ID 格式无效') end
+      ids[tid]=true
+    end
+    if next(ids)==nil then fail('目标线程列表为空') end
+    return ids
+  end)
+  pcall(function() list.destroy() end)
+  if not ok then fail(result) end
+  return result
+end
+
+local function same_set(a,b)
+  if not a or not b then return false end
+  for key in pairs(a) do if not b[key] then return false end end
+  for key in pairs(b) do if not a[key] then return false end end
+  return true
+end
+
+local function valid_count(count)
+  return integer(count) and count&gt;=0 and count&lt;0xffffffff
+end
+
+local function resume_threads()
+  local pending=Trainer.pending
+  if not pending then return true end
+  local succeeded=true
+  for _,entry in pairs(pending) do
+    if entry.suspended and not entry.resumed then
+      local ok,count=pcall(native,'ResumeThread',entry.handle)
+      if ok and valid_count(count) then
+        entry.resumed=true
+        if count~=entry.previous+1 then
+          -- 已成功归还一次计数，不能因不一致再次 ResumeThread。
+          entry.count_conflict=true
+          succeeded=false
+        end
+      else succeeded=false end
+    end
+    if (not entry.suspended or entry.resumed) and not entry.closed then
+      local ok,result=pcall(native,'CloseHandle',entry.handle)
+      if ok and result~=nil and result~=false and result~=0 then entry.closed=true else succeeded=false end
+    end
+    if entry.count_conflict then succeeded=false end
+  end
+  if succeeded then Trainer.pending=nil end
+  return succeeded
+end
+
+local function suspend_threads()
+  if Trainer.pending then fail('仍有待处理的线程恢复记录') end
+  Trainer.pause_started=getTickCount()
+  if not integer(Trainer.pause_started) then fail('无法读取暂停计时器') end
+  Trainer.pending={}
+  local previous
+  for attempt=1,4 do
+    local current=thread_ids()
+    for tid in pairs(current) do
+      if not Trainer.pending[tid] then
+        local handle=native('OpenThread',0x802,0,tid)
+        if not integer(handle) or handle&lt;=0 then fail('无法打开目标线程，已停止') end
+        local entry={handle=handle,suspended=false,resumed=false,closed=false}
+        Trainer.pending[tid]=entry
+        if native('GetProcessIdOfThread',handle)~=Trainer.pid then fail('线程不属于当前游戏进程') end
+        local count=native('SuspendThread',handle)
+        if not valid_count(count) then fail('暂停线程失败') end
+        entry.previous=count
+        entry.suspended=true
+        check_deadline()
+      end
+    end
+    local checked=thread_ids()
+    if same_set(current,checked) and same_set(previous,checked) then return end
+    previous=checked
+  end
+  fail('目标线程集合持续变化，已拒绝写入')
+end
+
+local function profile_reason()
+  local profile=CONFIG.profile
+  if type(profile)~='table' then return '评分字段尚未完成运行时验证' end
+  if profile.lp_verified~=true then return '生命值模型尚未完成运行时验证' end
+  if type(profile.fields)~='table' or #profile.fields==0 then return '没有已验证的评分字段' end
+  if type(getThreadlist)~='function' or type(createStringlist)~='function'
+      or type(executeCodeLocalEx)~='function' or type(getAddressSafe)~='function'
+      or type(getTickCount)~='function' or type(getOpenedProcessHandle)~='function' then
+    return '当前引擎没有可核实的 Win32 线程暂停接口'
+  end
+  local occupied={}
+  for _,field in ipairs(profile.fields) do
+    if not allowed[field.status or profile.status] or not integer(field.offset) or field.offset&lt;0
+        or field.offset&gt;0x10000 or (field.width~=2 and field.width~=4)
+        or not integer(field.value) or field.value&lt;0 or field.value&gt;=2^(field.width*8)
+        or type(field.name)~='string' then return '字段清单包含未验证或无效条目' end
+    if field.player_relative then
+      local layout=CONFIG.statistics_layout or {}
+      local expected=field.width==4 and layout.dword_player_stride or layout.word_player_stride
+      if not integer(field.player_stride) or field.player_stride~=expected then
+        return '玩家相对字段步长与静态统计布局不符'
+      end
+    end
+    for byte=field.offset,field.offset+field.width-1 do
+      if occupied[byte] then return '字段清单存在重叠' end
+      occupied[byte]=true
+    end
+  end
+end
+
+local function refresh()
+  Trainer.disabled_reason=profile_reason()
+  if ui.apply then ui.apply.Enabled=Trainer.connected and not Trainer.busy and not Trainer.pending
+      and Trainer.disabled_reason==nil end
+  if ui.status then
+    ui.status.Caption=Trainer.pending and '存在未恢复线程；请处理恢复记录后再操作'
+      or Trainer.disabled_reason or '字段已验证；请在决斗中手动执行一次'
+  end
+  if ui.speed then
+    ui.speed.Enabled=Trainer.connected and not Trainer.busy and not Trainer.pending
+    updating_ui=true
+    ui.speed.Checked=Trainer.speed
+    updating_ui=false
+  end
+end
+
+function Trainer.connect()
+  if Trainer.busy or Trainer.pending or Trainer.closed then return false end
+  if Trainer.speed then log('请先关闭当前进程的倍速，再重新连接'); return false end
+  local ok,message=pcall(function()
+    local pid=target_pid()
+    if openProcess(pid)~=true or getOpenedProcessID()~=pid then fail('连接 dlpc.exe 失败') end
+    local module=module_for(pid)
+    local digest=HASH.file(module.PathToFile)
+    if digest~=CONFIG.dll.sha256 then fail('DLL 文件哈希不受支持，已拒绝连接') end
+    Trainer.pid,Trainer.base,Trainer.path=pid,module.Address,module.PathToFile
+    Trainer.process_handle=getOpenedProcessHandle()
+    if not integer(Trainer.process_handle) or Trainer.process_handle&lt;=0 then fail('目标进程句柄无效') end
+    Trainer.connected=true
+    verify_code(regions())
+    log('已连接并核对 DLL 完整哈希、函数与根指针引用签名')
+  end)
+  if not ok then Trainer.connected=false; log(message) end
+  refresh()
+  return ok
+end
+
+function Trainer.diagnose()
+  if Trainer.busy or Trainer.pending then return false end
+  local ok,result=pcall(function()
+    local map=regions()
+    verify_code(map)
+    local before=snapshot(map)
+    if not stable(before,snapshot(map)) then fail('只读采样期间指针变化，请重试') end
+    log(string.format('只读诊断：根指针 0x%X；玩家 0 LP=%d；玩家 1 LP=%d',before.root,before.lp[1],before.lp[2]))
+    if before.context then
+      log(string.format('决斗上下文：本机玩家=%d；回合=%d；阶段=%d；结果=%d；结束标志=%d',
+        before.context.local_player,before.context.turn_number,before.context.phase,
+        before.context.result,before.context.finish))
+    end
+    if before.initial_lp_hint then
+      log(string.format('初始 LP 统计提示：玩家 0=%d；玩家 1=%d。该提示不证明当前决斗状态。',
+        before.initial_lp_hint[1],before.initial_lp_hint[2]))
+    end
+    return before
+  end)
+  if not ok then log(result) end
+  refresh()
+  return ok,result
+end
+
+local function write_checked(item,bytes,map)
+  identity()
+  access(item.address,#bytes,true,map)
+  if writeBytes(item.address,bytes)~=#bytes or not same(read(item.address,#bytes,map),bytes) then
+    fail('写入或写回核对失败')
+  end
+end
+
+function Trainer.apply()
+  if Trainer.busy or Trainer.pending or Trainer.closed then return false end
+  local reason=profile_reason()
+  if reason then log(reason..'；本次没有写入'); refresh(); return false end
+  Trainer.busy=true
+  refresh()
+  local changes,attempted={},0
+  local ok,message=pcall(function()
+    local initial_map=regions()
+    verify_code(initial_map)
+    local before=snapshot(initial_map)
+    suspend_threads()
+    local map=regions()
+    verify_code(map)
+    local current=snapshot(map)
+    if not stable(before,current) then fail('暂停前后决斗根指针或生命值指针变化；已拒绝写入') end
+    local context=current.context
+    if not context or not integer(context.turn_number) or context.turn_number&lt;1 or context.turn_number&gt;100
+        or not integer(context.phase) or context.phase&lt;0 or context.phase&gt;7
+        or context.result~=0 or context.finish~=0 or (context.local_player~=0 and context.local_player~=1) then
+      fail('当前上下文不符合进行中的决斗；已拒绝写入')
+    end
+    for _,lp in ipairs(current.lp) do if lp&lt;100 or lp&gt;10000000 then fail('生命值不在决斗执行范围内') end end
+    local function add(address,width,value,name)
+      access(address,width,true,map)
+      local item={address=address,old=read(address,width,map),new=bytes_for(value,width),name=name}
+      for _,other in ipairs(changes) do
+        if address&lt;other.address+#other.old and other.address&lt;address+width then fail('写入目标发生重叠') end
+      end
+      changes[#changes+1]=item
+    end
+    for _,field in ipairs(CONFIG.profile.fields) do
+      local offset=field.offset+(field.player_relative and context.local_player*field.player_stride or 0)
+      add(current.root+offset,field.width,field.value,field.name)
+    end
+    add(current.lp_pointer+context.local_player*CONFIG.lp_model.player_stride,4,8000 ~ current.mask,'本机玩家生命值')
+    add(current.lp_pointer+(1-context.local_player)*CONFIG.lp_model.player_stride,4,current.mask,'对手生命值')
+    -- 开始写入前，所有范围、旧值与字段必须已一次性验证完成。
+    if not stable(current,snapshot(map)) then fail('准备写入期间决斗结构变化') end
+    for i,item in ipairs(changes) do
+      check_deadline()
+      attempted=i
+      write_checked(item,item.new,map)
+    end
+    check_deadline()
+  end)
+  if not ok then
+    Trainer.rolling_back=true
+    local rollback=true
+    local map_ok,map=pcall(regions)
+    if attempted&gt;0 and not map_ok then rollback=false end
+    for i=attempted,1,-1 do
+      local item=changes[i]
+      if map_ok then
+        local restored=pcall(write_checked,item,item.old,map)
+        if not restored then rollback=false end
+      end
+    end
+    log('执行已停止：'..tostring(message))
+    if not rollback then
+      Trainer.rollback_failed=true
+      log('数据回滚失败；保留线程暂停与句柄，禁止自动恢复运行，请保留现场并重启游戏')
+    end
+  end
+  local resumed=true
+  if not Trainer.rollback_failed then resumed=resume_threads() end
+  Trainer.pause_started=nil
+  Trainer.rolling_back=false
+  if not resumed then log('线程恢复失败或计数冲突；保留记录供重试，禁止继续写入') end
+  Trainer.busy=false
+  if ok and resumed then log('本场单次写入及恢复完成；实际结算分数仍需观察') end
+  refresh()
+  return ok and resumed and not Trainer.rollback_failed
+end
+
+function Trainer.retry_resume()
+  if Trainer.rollback_failed then log('数据回滚未完成，禁止自动恢复运行'); return false end
+  local result=resume_threads()
+  log(result and '线程暂停计数已归还' or '仍有未恢复的线程记录')
+  refresh()
+  return result
+end
+
+function Trainer.set_speed(enabled)
+  if Trainer.pending or Trainer.busy then return false end
+  local ok,message=pcall(function()
+    identity()
+    speedhack_setSpeed(enabled and 4 or 1)
+    Trainer.speed=enabled
+    log(enabled and '已请求当前进程四倍速' or '已请求当前进程恢复一倍速')
+  end)
+  if not ok then log(message) end
+  refresh()
+  return ok
+end
+
+function Trainer.close()
+  if Trainer.busy then return false end
+  if Trainer.pending and not Trainer.retry_resume() then return false end
+  if Trainer.speed and not Trainer.set_speed(false) then
+    -- 不能把旧进程的倍速复位发送给新进程。
+    log('旧目标已改变，未向新进程发送倍速复位')
+  end
+  if ui.timer then ui.timer.Enabled=false; ui.timer.destroy() end
+  if ui.hotkey then ui.hotkey.destroy() end
+  Trainer.closed=true
+  return true
+end
+
+if type(createForm)=='function' then
+  ui.form=createForm(false)
+  ui.form.Caption='评分修改器修复版（验证中）'
+  ui.form.Width=720; ui.form.Height=510; ui.form.Position='poScreenCenter'
+  local function control(create,caption,x,y,width)
+    local item=create(ui.form)
+    item.Caption=caption; item.Left=x; item.Top=y; item.Width=width; item.Height=30
+    return item
+  end
+  ui.connect=control(createButton,'连接游戏',16,16,130)
+  ui.connect.OnClick=Trainer.connect
+  ui.diagnose=control(createButton,'只读诊断',160,16,130)
+  ui.diagnose.OnClick=Trainer.diagnose
+  ui.apply=control(createButton,'本场执行一次（F8）',304,16,190)
+  ui.apply.OnClick=Trainer.apply
+  ui.resume=control(createButton,'重试恢复线程',508,16,180)
+  ui.resume.OnClick=Trainer.retry_resume
+  ui.mirror=control(createButton,'镜碎：品质映射尚待验证',16,62,300)
+  ui.mirror.Enabled=false
+  ui.speed=control(createCheckBox,'当前进程四倍速',340,62,260)
+  ui.speed.OnChange=function() if not updating_ui then Trainer.set_speed(ui.speed.Checked) end end
+  ui.status=control(createLabel,'',16,105,670)
+  ui.status.Height=48; ui.status.WordWrap=true
+  ui.memo=createMemo(ui.form)
+  ui.memo.Left=16; ui.memo.Top=160; ui.memo.Width=670; ui.memo.Height=290; ui.memo.ReadOnly=true
+  ui.form.OnClose=function() return Trainer.close() and caFree or caNone end
+  ui.timer=createTimer(ui.form,false)
+  ui.timer.Interval=1000
+  ui.timer.OnTimer=function()
+    if Trainer.connected and not Trainer.busy and not Trainer.pending then
+      local ok,message=pcall(identity)
+      if not ok then log(message); refresh() end
+    end
+  end
+  ui.timer.Enabled=true
+  ui.hotkey=createHotkey(function() if ui.apply.Enabled then Trainer.apply() end end,0x77)
+  ui.form.show()
+end
+Trainer.ui=ui
+refresh()
+log('验证版已启动；不会自动进入决斗，不保证 9000／15000 分。镜碎功能尚未开放。')
+return Trainer
+</LuaScript></CheatTable>

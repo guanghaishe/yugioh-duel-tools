@@ -1,0 +1,2 @@
+# 原生Windows单文件工具的构建依赖；运行成品无需安装Python。
+pyinstaller==6.22.3

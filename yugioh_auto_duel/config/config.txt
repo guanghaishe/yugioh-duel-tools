@@ -1,0 +1,21 @@
+[Settings]
+if_special_event_duel = True
+portal_duel_return_world_idx = 3
+special_event_duel_return_world_idx = 3
+passer_duel_return_world_idx = 3
+passer_duel_first_run_timeout_minutes = 50
+passer_duel_subsequent_run_timeout_minutes = 15
+duel_type = passer_duel
+duel_times = 10000
+use_duel_orb = False
+duel_orb_count = 0
+portal_duel_clean_passer_on_insufficient_items = True
+card_convert_rarity = R
+yugioh_auto_duel_feishu_webhook_url =
+portal_duel_return_to_world = True
+portal_duel_return_every = 1
+rescue_duel_summons_per_rescue = 7
+rescue_duel_use_duel_disk = True
+duelist_road_switch_area = False
+duelist_road_laps_before_switch = 2
+

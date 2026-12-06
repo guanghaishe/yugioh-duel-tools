@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CheatTable CheatEngineTableVersion="45"><CheatEntries /><LuaScript>local f=createForm(false); f.Caption='界面加载检查'; f.Width=400; f.Height=200; f.show()</LuaScript></CheatTable>

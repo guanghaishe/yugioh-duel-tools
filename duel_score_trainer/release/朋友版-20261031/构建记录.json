@@ -1,0 +1,23 @@
+{
+  "说明": "构建与源文件指纹；实际验收以真实游戏记录为准",
+  "版本": "2026.10.31",
+  "Python版本": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "构建依赖": {
+    "pyinstaller": "6.22.3",
+    "lupa": "2.8"
+  },
+  "输出SHA256": "b2a9a2960216d289085c8d2020dbfadeeea169c577cb335d9d4a05582d7d261e",
+  "源文件SHA256": {
+    "manifest.json": "b50363c6df54cf3bb34f94e3616d19e20a653e6e98cd51bc0df42b8d53da82dd",
+    "sha256.lua": "ca3c938165ac5ce3e7e03571cf8fa83f9587c7451bbc8745c901351fa54978b5",
+    "trainer.lua": "3be6eb228e7c380ba34357d45f0ae53169149be7cec38b8bf6250d7a2cf03ec1",
+    "profiles/路人九千分.json": "3d4741e79ad3ff5c6f9e13246d95acbabd81ae68d3fed8abd490b31636847b2e",
+    "windows_gui.py": "a9febe71b9cca3430ae9a42caf312657690a9e8ef7c3e369681e8f4b09c28548",
+    "live_validate.py": "8e759dcddc382321128d058a4b548a6a760935bac3f6c6e8628df701d1b35cc2",
+    "make_table.py": "05f7ec4e809d143724c95148227d10d33a838f8c7c0b10a4e89911c01c6b73ef",
+    "inspect_runtime.py": "5b23a0be1d69f1c2cb684c0c8ce040ae47e403d0d8ac4ed35bda55fda5ceac57",
+    "build_native.py": "19b942a3fbc432a42eb2e220fdbc574a12cb25e884c45dea8f9da00a93d6c239",
+    "requirements.txt": "d01ba4b0662a464d6e01561660b2398c56f635a985729682fad709ad5c0bf31f",
+    "requirements-build.txt": "980ab22366dec5c6f84d69768db820f340a6d60d029bca3f522adc7f2c5a6640"
+  }
+}

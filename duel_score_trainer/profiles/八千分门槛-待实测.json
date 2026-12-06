@@ -1,0 +1,22 @@
+{
+  "dll_sha256": "c42d35d34ceb543b159c9b8c3d4e9a55243a5898d75a09efc0bf7d73b3cb5b26",
+  "说明": "已实测6000分的基础字段，加上15个本场已有简单品质UID；品质加分等待真实结算验证。目标超过8000分。",
+  "lp_verified": true,
+  "status": "功能实测完成",
+  "fields": [
+    {
+      "name": "单次最大战斗伤害",
+      "offset": 348,
+      "width": 4,
+      "value": 20000,
+      "player_relative": true,
+      "player_stride": 68,
+      "status": "功能实测完成"
+    }
+  ],
+  "quality": {
+    "minimum_count": 15,
+    "value": 3,
+    "status": "运行时只读验证完成"
+  }
+}

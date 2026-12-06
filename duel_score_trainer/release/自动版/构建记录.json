@@ -1,0 +1,14 @@
+{
+  "说明": "构建与源文件指纹；实际验收以真实游戏记录为准",
+  "输出SHA256": "b224d4f994acbdf493e7cac4c1a0b8494e3c22e1867bcd47cba2c2e08812a9e3",
+  "源文件SHA256": {
+    "manifest.json": "b50363c6df54cf3bb34f94e3616d19e20a653e6e98cd51bc0df42b8d53da82dd",
+    "sha256.lua": "ca3c938165ac5ce3e7e03571cf8fa83f9587c7451bbc8745c901351fa54978b5",
+    "trainer.lua": "72c3ed74812914882cf8abfe00cc7ceab3e0f261227e07086bd04c20c1201ae6",
+    "profiles/路人九千分.json": "3d4741e79ad3ff5c6f9e13246d95acbabd81ae68d3fed8abd490b31636847b2e",
+    "windows_gui.py": "195efbf8472b4fa13fac9e0a625f864ff22cdde39da2c6401822fe1d37894613",
+    "live_validate.py": "f6a42143d0d915fd8a16846482a91d71dc4e85f167ddf8f725c056f5fe361c34",
+    "make_table.py": "05f7ec4e809d143724c95148227d10d33a838f8c7c0b10a4e89911c01c6b73ef",
+    "inspect_runtime.py": "5b23a0be1d69f1c2cb684c0c8ce040ae47e403d0d8ac4ed35bda55fda5ceac57"
+  }
+}

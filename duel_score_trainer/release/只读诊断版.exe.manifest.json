@@ -1,0 +1,71 @@
+{
+  "source_sha256": "aaeb1d108c900bcbd243b85e22a924c872e69e8f66cc716ae5451be7b0d143d3",
+  "output_sha256": "5272064afd5c29f607ce912443c88246550d78a912145fcee3b388cd5d3e868f",
+  "table_sha256": "13c444c6171ac8c911a8092a9cf8006fbb2326f8ba6e0882511f225be3bfd7c2",
+  "resource_key": [
+    10,
+    "ARCHIVE",
+    0
+  ],
+  "source_members": {
+    "CET_TRAINER.CETRAINER": {
+      "size": 4210,
+      "sha256": "4d1eae5983b2779ac99171232d50f6c720865951b338e428f6c482ad425bb2b9"
+    },
+    "defines.lua": {
+      "size": 12502,
+      "sha256": "82e8ef7df20a86791cef062f2dcacb1d91b4adc9f5dea2fd274886be8365b2f8"
+    },
+    "cheatengine-x86_64.exe": {
+      "size": 16718264,
+      "sha256": "ac9bcc7813c0063bdcd36d8e4e79a59b22f6e95c2d74c65a4249c7d5319ae3f6"
+    },
+    "lua53-64.dll": {
+      "size": 541592,
+      "sha256": "6d0a06b90213f082cb98950890518c0f08b9fc16dbfab34d400267cb6cdadeff"
+    },
+    "speedhack-x86_64.dll": {
+      "size": 262552,
+      "sha256": "5421b570fbc1165d7794c08279e311672dc4f42cb7ae1cbddcd7eea0b1136fff"
+    },
+    "DotNetDataCollector32.exe": {
+      "size": 183200,
+      "sha256": "4168d6408994a297665aeea68abb6c062d58ea00851751959557e7f8a8bac17d"
+    },
+    "DotNetDataCollector64.exe": {
+      "size": 210336,
+      "sha256": "f0f3d0fad632d9ddac8ff0b4eaec20094fa0f9abddf784954dfbb0723a997f21"
+    }
+  },
+  "output_members": {
+    "CET_TRAINER.CETRAINER": {
+      "size": 20583,
+      "sha256": "b24f427f6f752aa9c0faaae1bbd2f0f33161fe92427144e2671633b90c30305c"
+    },
+    "defines.lua": {
+      "size": 12502,
+      "sha256": "82e8ef7df20a86791cef062f2dcacb1d91b4adc9f5dea2fd274886be8365b2f8"
+    },
+    "cheatengine-x86_64.exe": {
+      "size": 16718264,
+      "sha256": "ac9bcc7813c0063bdcd36d8e4e79a59b22f6e95c2d74c65a4249c7d5319ae3f6"
+    },
+    "lua53-64.dll": {
+      "size": 541592,
+      "sha256": "6d0a06b90213f082cb98950890518c0f08b9fc16dbfab34d400267cb6cdadeff"
+    },
+    "speedhack-x86_64.dll": {
+      "size": 262552,
+      "sha256": "5421b570fbc1165d7794c08279e311672dc4f42cb7ae1cbddcd7eea0b1136fff"
+    },
+    "DotNetDataCollector32.exe": {
+      "size": 183200,
+      "sha256": "4168d6408994a297665aeea68abb6c062d58ea00851751959557e7f8a8bac17d"
+    },
+    "DotNetDataCollector64.exe": {
+      "size": 210336,
+      "sha256": "f0f3d0fad632d9ddac8ff0b4eaec20094fa0f9abddf784954dfbb0723a997f21"
+    }
+  },
+  "verification": "离线完整性与往返校验通过；未执行程序，未验证实际游戏功能"
+}
