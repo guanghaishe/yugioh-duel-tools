@@ -30,8 +30,10 @@ class Config:
 
     def __init__(self, config_file_path=None):
         # 配置文件路径
-        self.config_file_path = config_file_path or os.path.join(
-            os.path.dirname(__file__), 'config.txt'
+        config_dir = os.path.dirname(__file__)
+        local_path = os.path.join(config_dir, 'config.local.txt')
+        self.config_file_path = config_file_path or (
+            local_path if os.path.isfile(local_path) else os.path.join(config_dir, 'config.txt')
         )
 
         self.if_special_event_duel = False

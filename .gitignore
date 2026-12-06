@@ -8,3 +8,6 @@ build/
 .idea/
 .claude/worktrees/
 .claude/settings.local.json
+/.venv/
+
+/yugioh_auto_duel/config/config.local.txt
